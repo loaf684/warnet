@@ -28,7 +28,7 @@ Pengunjung memakai ponsel dengan koneksi seadanya; operator warnet melayani di m
 
 ## Capabilities and Constraints
 
-Terkonfirmasi ada di kode atau diminta pengguna: kalkulator biaya dari daftar paket; formulir pendaftaran dengan validasi, kartu member, dan riwayat di localStorage; tautan konfirmasi WhatsApp; galeri foto, pemutar video, musik latar opsional; tema terang/gelap. Tidak ada: pembayaran, akun, ketersediaan PC yang benar-benar real-time (papan saat ini simulasi), CMS.
+Terkonfirmasi ada di kode atau diminta pengguna: kalkulator biaya dari daftar paket; formulir pendaftaran dengan validasi, kartu member, dan riwayat di localStorage; tautan konfirmasi WhatsApp; galeri foto, pemutar video, musik latar opsional; tema terang/gelap. Harga paket adalah harga total durasinya per PC (3 jam Rp12.000 berarti Rp12.000 per PC, bukan tarif per jam dikali jam) dan tidak ada pajak atau biaya tambahan di kalkulator maupun formulir; satu-satunya pengurang adalah diskon member 10% dan diskon ramai 5% di atas Rp100.000. Tidak ada: pembayaran, akun, ketersediaan PC yang benar-benar real-time (papan saat ini simulasi), CMS.
 
 ## Brand Commitments
 

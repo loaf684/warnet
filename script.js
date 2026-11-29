@@ -122,9 +122,11 @@
             Object.entries(jamMap).map(([jam, harga]) => ({ kelas, jam: Number(jam), harga })));
     }
 
-    function hitungBiaya(kelas, jam, jumlah, member, harga) {
+    function hitungBiaya({ harga, jumlah, member }) {
         const tarif = Number(harga) || 0;
-        const subtotal = tarif * jam * jumlah;
+        // Harga paket sudah mencakup durasinya: "3 jam Rp12.000" berarti
+        // Rp12.000 per PC, bukan Rp12.000 × 3. Tidak ada pajak/biaya lain.
+        const subtotal = tarif * jumlah;
         const potonganMember = member ? Math.round(subtotal * DISKON_MEMBER) : 0;
         const potonganRamai = subtotal >= AMBANG_RAMAI ? Math.round(subtotal * DISKON_RAMAI) : 0;
         return {
@@ -176,10 +178,10 @@
                 total.textContent = rupiah(0);
                 return;
             }
-            const r = hitungBiaya(kelas, jam, pc, member.checked, harga);
+            const r = hitungBiaya({ harga, jumlah: pc, member: member.checked });
             const list = [
-                { label: `Tarif ${KELAS[kelas]} ${jam} jam`, nilai: rupiah(r.tarif) },
-                { label: `${jam} jam × ${pc} PC`, nilai: rupiah(r.subtotal) }
+                { label: `Paket ${KELAS[kelas]} ${jam} jam`, nilai: rupiah(r.tarif) },
+                { label: `${pc} PC`, nilai: rupiah(r.subtotal) }
             ];
             if (r.potonganMember) list.push({ label: "Potongan member 10%", nilai: "−" + rupiah(r.potonganMember), diskon: true });
             if (r.potonganRamai) list.push({ label: "Potongan ramai 5%", nilai: "−" + rupiah(r.potonganRamai), diskon: true });
@@ -421,7 +423,7 @@
         const renderTotal = () => {
             const d = baca();
             if (!d.kelas || !d.jam) { totalEl.textContent = rupiah(0); return; }
-            totalEl.textContent = rupiah(hitungBiaya(d.kelas, d.jam, d.pc, false, tarifUntuk(d.kelas, d.jam)).total);
+            totalEl.textContent = rupiah(hitungBiaya({ harga: tarifUntuk(d.kelas, d.jam), jumlah: d.pc, member: false }).total);
         };
 
         const params = new URLSearchParams(location.search);
@@ -479,7 +481,7 @@
                 return;
             }
             const d = baca();
-            const biaya = hitungBiaya(d.kelas, d.jam, d.pc, false, tarifUntuk(d.kelas, d.jam));
+            const biaya = hitungBiaya({ harga: tarifUntuk(d.kelas, d.jam), jumlah: d.pc, member: false });
             const kartuBaru = {
                 ...d,
                 id: "WR-" + Math.random().toString(36).slice(2, 6).toUpperCase(),
