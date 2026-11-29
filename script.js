@@ -468,7 +468,7 @@
                     const nama = k.nama.split(" ")[0];
                     return `<li><span>${nama} · ${KELAS[k.kelas]} ${k.jam} jam</span><span class="mono">${k.id}</span></li>`;
                 }).join("")
-                : "<li>Belum ada kartu tercetak.</li>";
+                : "<li>Belum ada kartu tersimpan.</li>";
         };
 
         form.addEventListener("submit", (e) => {

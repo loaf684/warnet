@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Cetak kartu member — Warnet 100T</title>
-    <meta name="description" content="Isi formulir Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu cetak kartu member dan konfirmasi ke operator lewat WhatsApp.">
+    <title>Daftar member — Warnet 100T</title>
+    <meta name="description" content="Isi formulir Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu buat kartu member dan konfirmasi ke operator lewat WhatsApp.">
     <meta name="theme-color" content="#efe4cf">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3fbf'/%3E%3Cg fill='%23efe4cf'%3E%3Ccircle cx='16' cy='18' r='4'/%3E%3Ccircle cx='32' cy='18' r='4'/%3E%3Ccircle cx='48' cy='18' r='4'/%3E%3Ccircle cx='16' cy='32' r='4'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3Ccircle cx='48' cy='32' r='4'/%3E%3Ccircle cx='16' cy='46' r='4'/%3E%3Ccircle cx='32' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='48' cy='46' r='4' fill='%230b1220'/%3E%3C/svg%3E">
     <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -52,9 +52,8 @@
     <main id="konten">
         <section class="halaman-kepala">
             <div class="wrap">
-                <h1>Satu formulir, satu kartu tercetak</h1>
-                <span class="mono">Lembar 3 dari 3 · formulir kartu</span>
-                <p>Isi data, pilih paket, lalu kartu member dicetak di halaman ini dengan nomor seri dan lubang jam. Konfirmasi dikirim ke operator lewat WhatsApp.</p>
+                <h1>Daftar member</h1>
+                <p>Isi data dan pilih paket. Setelah dikirim, kartu member dengan nomor sendiri muncul di halaman ini, siap ditunjukkan di kasir.</p>
             </div>
         </section>
 
@@ -63,7 +62,7 @@
                 <div>
                     <form class="formulir" id="form-member" novalidate>
                         <div class="formulir__kepala">
-                            <h2>Formulir member</h2>
+                            <h2>Data Anda</h2>
                             <span class="mono">Tanda * wajib</span>
                         </div>
 
@@ -115,11 +114,11 @@
 
                         <p class="nota__total"><span>Total</span> <strong id="total-form">Rp0</strong></p>
 
-                        <button class="tombol tombol--isi tombol--penuh" type="submit">Cetak kartu</button>
+                        <button class="tombol tombol--isi tombol--penuh" type="submit">Buat kartu</button>
                         <p style="margin:.8rem 0 0">
                             <a class="tombol tombol--penuh" id="form-wa" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Konfirmasi ke operator</a>
                         </p>
-                        <p class="bantuan" style="margin-top:.9rem">Kartu bisa dicetak ulang dari riwayat di bawah.</p>
+                        <p class="bantuan" style="margin-top:.9rem">Kartu tersimpan dan bisa dibuka lagi dari riwayat di bawah.</p>
                     </form>
 
                     <div class="kartu-cetak">
@@ -143,9 +142,9 @@
                     </div>
 
                     <section class="bagian" style="padding-bottom:0">
-                        <h2 style="font-size:1.15rem">Kartu yang pernah dicetak</h2>
+                        <h2 style="font-size:1.15rem">Kartu tersimpan</h2>
                         <ul class="riwayat" id="riwayat">
-                            <li>Belum ada kartu tercetak.</li>
+                            <li>Belum ada kartu tersimpan.</li>
                         </ul>
                         <p style="margin-top:1rem"><button class="tombol tombol--kecil" type="button" id="hapus-riwayat">Hapus riwayat kartu</button></p>
                     </section>
@@ -153,11 +152,11 @@
 
                 <aside class="catatan-sisi">
                     <section>
-                        <h2 style="font-size:1.15rem">Cara mencetak</h2>
+                        <h2 style="font-size:1.15rem">Cara daftar</h2>
                         <ol class="langkah">
                             <li><strong>Isi data</strong>Nama dan nomor WhatsApp yang aktif agar operator bisa mengonfirmasi meja.</li>
                             <li><strong>Pilih paket</strong>Total mengikuti tabel tarif Reguler dan VIP di beranda.</li>
-                            <li><strong>Simpan kartu</strong>Tekan cetak, lalu kirim ringkasan ke operator lewat WhatsApp.</li>
+                            <li><strong>Simpan kartu</strong>Tekan Buat kartu, lalu kirim ringkasan ke operator lewat WhatsApp.</li>
                         </ol>
                     </section>
                     <section>
@@ -183,7 +182,7 @@
             <div class="kaki__isi">
                 <div>
                     <p class="mono">Warnet 100T</p>
-                    <p>Kartu langganan untuk PC Reguler dan VIP. Buka 24 jam, operator selalu di meja depan.</p>
+                    <p>Warnet 24 jam untuk PC Reguler dan VIP. Operator selalu di meja depan.</p>
                 </div>
                 <div>
                     <h2>Navigasi</h2>

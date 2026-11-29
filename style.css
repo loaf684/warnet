@@ -109,6 +109,7 @@
 *::after { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
+[id] { scroll-margin-top: 5.2rem; }
 
 body {
     margin: 0;
@@ -423,14 +424,6 @@ input, select, textarea { accent-color: var(--biru); }
     letter-spacing: .1em;
 }
 .punch__hitung strong { font-family: "Archivo", sans-serif; font-size: 1.15rem; letter-spacing: -.02em; }
-.punch__ket {
-    grid-column: 1 / -1;
-    justify-self: start;
-    margin: .35rem 0 0;
-    font-size: .7rem;
-    line-height: 1.55;
-    letter-spacing: .06em;
-}
 .lubang {
     width: 100%;
     max-width: 34px;
@@ -479,7 +472,7 @@ input, select, textarea { accent-color: var(--biru); }
 .bagian { padding: clamp(2.2rem, 5vw, 3.6rem) 0; }
 .bagian--garis { border-top: 1.5px solid var(--tinta); }
 
-/* Sisi belakang kartu: panel ultramarin, kertas cream sebagai tinta roncean */
+/* Panel tarif: ultramarin, kertas cream sebagai tinta roncean */
 #tarif {
     position: relative;
     width: min(100% - 2.5rem, var(--lebar));
@@ -509,7 +502,7 @@ input, select, textarea { accent-color: var(--biru); }
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
     gap: 1rem 2.5rem;
-    align-items: end;
+    align-items: baseline;
     margin-bottom: 1.8rem;
 }
 .bagian__kepala h2 { margin: 0; }
@@ -658,7 +651,7 @@ input, select, textarea { accent-color: var(--biru); }
 .nota__total strong { font-family: var(--mono); font-size: 1.5rem; color: var(--tinta); }
 .nota__catatan { margin: .9rem 0 0; font-size: .75rem; color: var(--tinta-70); }
 
-/* Foto tempel */
+/* Galeri foto */
 .foto-deret { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
 .foto {
     position: relative;
@@ -715,8 +708,8 @@ input, select, textarea { accent-color: var(--biru); }
 /* --- Halaman fasilitas ---------------------------------------------------- */
 .halaman-kepala { padding: clamp(1.8rem, 4vw, 3rem) 0 clamp(1rem, 2vw, 1.4rem); }
 .halaman-kepala h1 { font-size: clamp(2rem, 5vw, 3.6rem); font-weight: 900; letter-spacing: -.04em; max-width: 22ch; }
-.halaman-kepala .mono { display: block; margin: .2rem 0 1rem; color: var(--cap-tinta); }
 .halaman-kepala p { max-width: 60ch; color: var(--tinta-70); }
+.halaman-kepala + .bagian { padding-top: clamp(1rem, 2vw, 1.6rem); }
 
 .spesifikasi { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.4rem, 4vw, 3rem); }
 .spesifikasi__kolom { border-top: 2px solid var(--tinta); padding-top: .8rem; }
