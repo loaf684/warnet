@@ -468,7 +468,7 @@
                     const nama = k.nama.split(" ")[0];
                     return `<li><span>${nama} · ${KELAS[k.kelas]} ${k.jam} jam</span><span class="mono">${k.id}</span></li>`;
                 }).join("")
-                : "<li>Belum ada kartu yang dicetak di perangkat ini.</li>";
+                : "<li>Belum ada kartu tercetak.</li>";
         };
 
         form.addEventListener("submit", (e) => {
@@ -518,7 +518,7 @@
             store.set(KEY.kartu, []);
             kartu.hidden = true;
             renderRiwayat();
-            pesan("Data kartu di perangkat ini dihapus.");
+            pesan("Riwayat kartu dihapus.");
         });
 
         renderTotal();
