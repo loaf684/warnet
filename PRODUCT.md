@@ -1,0 +1,51 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Terbukti dari kode, bukan hasil tanya: HTML/CSS/JS statis, tanpa framework, tanpa build step (halaman dibuka langsung atau lewat static server). Jawaban pengguna untuk pertanyaan batasan bukan daftar pilihan melainkan teks bebas "sebagusnya", jadi tidak ada batasan lain yang tercatat sebagai fakta. Konsekuensi kerja: hindari permintaan jaringan pihak ketiga saat runtime (font/ikon lokal), karena aset eksternal tidak pernah dikonfirmasi boleh.
+
+## Users
+
+Calon pelanggan warnet yang belum pernah datang: membuka situs di ponsel, sering saat sedang di luar rumah atau malam hari, sambil memutuskan warnet mana yang layak didatangi. Pekerjaannya: tahu harga per jam dan beda kelas PC, tahu apa yang didapat, lalu memesan atau langsung datang.
+
+## Product Purpose
+
+Warnet 100T menyewakan PC per jam dalam dua kelas (Reguler dan VIP). Situs ini memperlihatkan fasilitas, tarif, dan ketersediaan, lalu menyalurkan calon pelanggan ke pemesanan/member. Sukses = pengunjung paham harga dan cara datang dalam hitungan detik, lalu menghubungi operator atau mengisi pendaftaran.
+
+## Positioning
+
+Mekanisme yang terlihat di produk: dua kelas perangkat dengan tarif per jam di satu lokasi, ditambah pendaftaran member daring tanpa akun dan tanpa server (data tersimpan di perangkat pengunjung, diakhiri percakapan WhatsApp dengan operator).
+
+## Operating Context
+
+Pengunjung memakai ponsel dengan koneksi seadanya; operator warnet melayani di meja depan dan lewat WhatsApp; situs statis, tanpa backend, tanpa basis data, tanpa analitik. Turnamen/rombongan masuk lewat percakapan, bukan lewat sistem.
+
+## Capabilities and Constraints
+
+Terkonfirmasi ada di kode atau diminta pengguna: kalkulator biaya dari daftar paket; formulir pendaftaran dengan validasi, kartu member, dan riwayat di localStorage; tautan konfirmasi WhatsApp; galeri foto, pemutar video, musik latar opsional; tema terang/gelap. Tidak ada: pembayaran, akun, ketersediaan PC yang benar-benar real-time (papan saat ini simulasi), CMS.
+
+## Brand Commitments
+
+Nama "Warnet 100T" dan aset milik proyek: `scr/img/war2.jpg`, `scr/img/warnet-r-1.jpg`, `scr/img/bisnis-warnet.jpg`, `scr/videos/warnet.mp4`, `scr/audio/cyber-zone.mp3`. Tidak ada komitmen visual lain yang mengikat: tampilan gelap-teal saat ini dibuat di sesi kerja ini, bukan warisan merek, dan menjadi anti-referensi untuk perancangan ulang.
+
+## Evidence on Hand
+
+Nyata dan boleh dipakai: tiga foto ruang, satu video suasana, satu trek audio. **Tidak ada** bukti untuk: harga, alamat, nomor telepon, tahun berdiri, jumlah pelanggan, penilaian/rating, testimoni, atau jumlah PC. Pengguna mengonfirmasi seluruh data angka dan kontak di situs adalah placeholder ("semua placeholder"), jadi tidak boleh ditampilkan sebagai fakta.
+
+## Product Principles
+
+1. Harga dan cara datang harus terbaca di ponsel dalam beberapa detik, tanpa menggulir jauh.
+2. Angka yang belum nyata ditandai sebagai contoh; situs tidak mengarang klaim (rating, jumlah pelanggan, tahun berdiri).
+3. Satu berkas statis, tanpa dependensi runtime eksternal; semua interaksi bekerja tanpa server.
+4. Setiap alur berakhir pada tindakan nyata: telepon, WhatsApp, atau datang ke kasir.
+5. Perangkat dan ruang adalah bukti jualannya; foto ruang sungguhan lebih penting daripada ornamen.
+
+## Accessibility & Inclusion
+
+Tidak ada kebutuhan khusus yang dinyatakan pengguna. Lantai yang tetap berlaku: kontras teks ≥4,5:1, fokus keyboard terlihat, label form eksplisit, hormati `prefers-reduced-motion`.
