@@ -271,7 +271,6 @@ input, select, textarea { accent-color: var(--biru); }
     text-decoration: none;
 }
 .merek__nama { font: 800 1rem/1 "Archivo", sans-serif; letter-spacing: .02em; }
-.merek__seri { opacity: .7; font-size: .7rem; }
 
 .nav { margin-left: auto; }
 .nav__daftar { display: flex; gap: .35rem; margin: 0; padding: 0; list-style: none; }
@@ -346,7 +345,7 @@ input, select, textarea { accent-color: var(--biru); }
 .kartu__seri {
     grid-area: seri;
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 1rem;
     padding-bottom: .6rem;
     border-bottom: 1px solid color-mix(in srgb, var(--kertas) 38%, transparent);
@@ -1080,7 +1079,6 @@ input, select, textarea { accent-color: var(--biru); }
     .medan { padding: .7rem; font-size: .7rem; }
     .nav-aktif { display: inline-grid; }
     .pita__isi { position: relative; }
-    .merek__seri { display: none; }
     #tarif { width: min(100% - 1.6rem, var(--lebar)); }
     .pita__alat { margin-left: auto; }
 }
