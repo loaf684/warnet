@@ -40,6 +40,7 @@
 
 /* --- Token ---------------------------------------------------------------- */
 :root {
+    color-scheme: light;
     --kertas: #efe4cf;
     --kertas-tinggi: #f7f0e1;
     --kertas-rendah: #e2d4b6;
@@ -60,6 +61,7 @@
 /* Kondisi cahaya: meja siang (default) atau lampu meja malam.
    Halaman (meja) menjadi gelap; objek cetak tetap memakai tinta aslinya. */
 [data-cahaya="malam"] {
+    color-scheme: dark;
     --kertas: #14110d;
     --kertas-tinggi: #1c1813;
     --kertas-rendah: #0d0b08;
@@ -77,6 +79,7 @@
 /* Objek cetak tidak ikut berubah saat lampu meja dimatikan: kertas dan tinta
    adalah milik kartu, bukan milik ruangan. */
 [data-cahaya="malam"] :is(.kartu-depan, #tarif, .tarif-cetak, .kartu-member, .formulir, .nota, .foto, .tirai__panel, .papan) {
+    color-scheme: light;
     --kertas: #efe4cf;
     --kertas-tinggi: #f7f0e1;
     --kertas-rendah: #e2d4b6;
@@ -190,6 +193,12 @@ p { margin: 0 0 1em; }
 .lewati:focus { left: 0; }
 
 input, select, textarea { accent-color: var(--biru); }
+/* Daftar dropdown ikut kertas di mana kontrol itu berada, bukan putih bawaan. */
+select option,
+select optgroup {
+    background-color: var(--kertas-tinggi);
+    color: var(--tinta);
+}
 
 /* Garis pemandu bertitik — dipakai di baris tarif dan nota */
 .titik {
