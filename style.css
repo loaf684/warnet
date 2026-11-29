@@ -476,13 +476,6 @@ input, select, textarea { accent-color: var(--biru); }
 }
 .kartu-depan .tombol:hover { background: var(--tinta); border-color: var(--tinta); color: var(--kertas-tinggi); }
 
-.catatan-contoh {
-    margin: .9rem 0 0;
-    text-align: right;
-    color: var(--tinta-70);
-    font-size: .7rem;
-}
-
 /* --- Bagian --------------------------------------------------------------- */
 .bagian { padding: clamp(2.2rem, 5vw, 3.6rem) 0; }
 .bagian--garis { border-top: 1.5px solid var(--tinta); }
@@ -513,16 +506,6 @@ input, select, textarea { accent-color: var(--biru); }
 #tarif .tarif-baris__nama small { color: color-mix(in srgb, var(--kertas-tinggi) 88%, transparent); }
 #tarif .tarif-baris__aksi a { color: var(--kertas-tinggi); border-color: color-mix(in srgb, var(--kertas-tinggi) 70%, transparent); }
 #tarif .tarif-baris__aksi a:hover { color: #fff; border-color: #fff; }
-.tarif-contoh {
-    display: block;
-    width: fit-content;
-    margin: 0 0 .7rem auto;
-    padding: .2rem .5rem;
-    border: 1px solid color-mix(in srgb, var(--kertas-tinggi) 55%, transparent);
-    border-radius: 2px;
-    font-size: .7rem;
-    color: color-mix(in srgb, var(--kertas-tinggi) 88%, transparent);
-}
 .bagian__kepala {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);

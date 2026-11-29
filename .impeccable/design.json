@@ -54,7 +54,7 @@
     ],
     "motion": [
       { "name": "card-settles", "value": "cubic-bezier(.16,1,.3,1) 780ms", "purpose": "The single authored entrance: the hero card seats onto the counter." },
-      { "name": "stamp-lands", "value": "cubic-bezier(.16,1,.3,1) 280ms delay 80ms", "purpose": "The CONTOH stamp presses onto the rate block." },
+      { "name": "stamp-lands", "value": "cubic-bezier(.16,1,.3,1) 280ms delay 80ms", "purpose": "The shop stamp presses onto the rate block." },
       { "name": "laminasi-sheen", "value": "cubic-bezier(.16,1,.3,1) 900ms", "purpose": "Narrow diagonal sheen travels once on card hover." },
       { "name": "state-swap", "value": "150ms ease", "purpose": "Button and nav field inversion; no transform bounce." }
     ],
@@ -122,7 +122,7 @@
   ],
   "narrative": {
     "northStar": "The Laminated Counter",
-    "overview": "The site is a single physical object on a warnet counter: a laminated membership card, printed in one ultramarine ink on pulp stock, carrying a rate block, a punch grid for hours used, a signature strip, and one rubber stamp. Pages are the card's sides and the papers that travel with it — the back-side tariff sheet, the punched availability board, the printed enrollment form that produces a card of your own. Nothing floats: a figure sits on a ruled line, a section is separated by a hairline, and every unverified number is stamped CONTOH or labelled \"contoh\" in text.",
+    "overview": "The site is a single physical object on a warnet counter: a laminated membership card, printed in one ultramarine ink on pulp stock, carrying a rate block, a punch grid for hours used, a signature strip, and one rubber stamp. Pages are the card's sides and the papers that travel with it — the back-side tariff sheet, the punched availability board, the printed enrollment form that produces a card of your own. Nothing floats: a figure sits on a ruled line, a section is separated by a hairline, and one stamp marks the printed surface.",
     "keyCharacteristics": [
       "Paper stock as the page ground, with a faint paper-fibre speckle.",
       "Ultramarine printed fields carry the offer; cream paper carries the reading.",
@@ -139,7 +139,8 @@
     ],
     "dos": [
       "Do put every countable figure in Martian Mono, tabular, aligned to a dotted leader.",
-      "Do label every example figure with the CONTOH stamp or the word \"contoh\" in text, including the address and phone.",
+      "Do keep the stamp as a printed mark with a real job — 24 JAM on the rate block, MEMBER on the card — never as a data caveat or decorative flourish.",
+      "Do keep every placeholder figure in one source so it can be replaced before launch.",
       "Do let ultramarine own whole fields and let cream carry reading; keep vermilion for stamps and warnings.",
       "Do use punch holes for state and count, with a text summary beside them for screen readers.",
       "Do keep one authored motion moment (card settles, stamp lands) and respect prefers-reduced-motion."
@@ -150,7 +151,7 @@
       "Don't place a kicker or tracked label above a heading.",
       "Don't nest a card inside a printable panel; printed areas are flat blocks with square corners and hairlines.",
       "Don't set body copy in Martian Mono, or display weight on section headings.",
-      "Don't imply the prices, address, phone, or availability are real; the board is labelled \"simulasi · bukan data kasir\"."
+      "Don't present the availability board as live kasir data; it is labelled as a simulation."
     ]
   }
 }

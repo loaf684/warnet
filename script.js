@@ -377,7 +377,7 @@
     /* --- Formulir dan kartu cetak ----------------------------------------- */
     const ATURAN = {
         nama: (v) => v.trim().length >= 3 || "Nama minimal 3 karakter.",
-        hp: (v) => /^(\+62|62|0)8[1-9][0-9]{6,11}$/.test(v.replace(/[\s-]/g, "")) || "Nomor HP belum benar, contoh 081234567890.",
+        hp: (v) => /^(\+62|62|0)8[1-9][0-9]{6,11}$/.test(v.replace(/[\s-]/g, "")) || "Nomor HP belum benar, mis. 081234567890.",
         email: (v) => !v.trim() || /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v.trim()) || "Format email belum benar.",
         paket: (v) => Boolean(v) || "Pilih paket dulu.",
         pc: (v) => (Number(v) >= 1 && Number(v) <= 10) || "Jumlah PC 1 sampai 10.",

@@ -41,7 +41,7 @@ Nyata dan boleh dipakai: tiga foto ruang, satu video suasana, satu trek audio. *
 ## Product Principles
 
 1. Harga dan cara datang harus terbaca di ponsel dalam beberapa detik, tanpa menggulir jauh.
-2. Angka yang belum nyata ditandai sebagai contoh; situs tidak mengarang klaim (rating, jumlah pelanggan, tahun berdiri).
+2. Angka, alamat, dan kontak masih placeholder di sumber. Atas permintaan pengguna (29 November 2026) label "contoh" dihapus dari antarmuka: ganti angka dan kontak sebelum dipakai publik, dan jangan menambah klaim baru (rating, jumlah pelanggan, tahun berdiri).
 3. Satu berkas statis, tanpa dependensi runtime eksternal; semua interaksi bekerja tanpa server.
 4. Setiap alur berakhir pada tindakan nyata: telepon, WhatsApp, atau datang ke kasir.
 5. Perangkat dan ruang adalah bukti jualannya; foto ruang sungguhan lebih penting daripada ornamen.

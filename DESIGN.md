@@ -89,7 +89,7 @@ components:
 
 **Creative North Star: "The Laminated Counter"**
 
-The site is a single physical object on a warnet counter: a laminated membership card, printed in one ultramarine ink on pulp stock, carrying a rate block, a punch grid for hours used, a signature strip, and one rubber stamp. Pages are the card's sides and the papers that travel with it — the back-side tariff sheet, the punched availability board, the printed enrollment form that produces a card of your own. Nothing floats: a figure sits on a ruled line, a section is separated by a hairline, and every unverified number is stamped `CONTOH` or labelled "contoh" in text.
+The site is a single physical object on a warnet counter: a laminated membership card, printed in one ultramarine ink on pulp stock, carrying a rate block, a punch grid for hours used, a signature strip, and one rubber stamp. Pages are the card's sides and the papers that travel with it — the back-side tariff sheet, the punched availability board, the printed enrollment form that produces a card of your own. Nothing floats: a figure sits on a ruled line, a section is separated by a hairline, and one stamp marks the printed surface.
 
 The palette is deliberately two inks plus paper: ultramarine prints the large fields, black prints text, vermilion belongs to the rubber stamp only. The room photographs are the single photographic material and they are treated as prints tucked onto the card, never as background washes. Type is a wide grotesque for the card's voice and a tabular mono for anything countable — serial numbers, hours, prices, status clocks.
 
@@ -109,7 +109,7 @@ Two printing inks and a rubber stamp on warm pulp stock; the night state is a li
 - **Ultramarine Shade** (#16308f): pressed state and hover of primary fills (night: #3355d8 / #1f3aa8).
 
 ### Secondary
-- **Rubber Stamp Vermilion** (#c8402c): the `CONTOH` stamp, its double border, and the "simulasi" warning line. Never used for body text, never as a button fill.
+- **Rubber Stamp Vermilion** (#c8402c): the shop stamp that lands on the rate block (`24 JAM`) and on the printed member card (`MEMBER`), plus the "simulasi" line on the availability board. Never used for body text, never as a button fill.
 - **Vermilion Ink** (#9c2b18): the same colour deepened for small stamp text and form errors so it clears 4.5:1 on paper.
 
 ### Neutral
@@ -201,7 +201,8 @@ A 6×4 registry on the hero (same on mobile) and a 10-column board on the facili
 
 ### Do:
 - **Do** put every countable figure in Martian Mono, tabular, aligned to a dotted leader.
-- **Do** label every example figure with the `CONTOH` stamp or the word "contoh" in text, including the address and phone.
+- **Do** keep the stamp as a printed mark with a real job — `24 JAM` on the rate block, `MEMBER` on the card — never as a data caveat or decorative flourish.
+- **Do** keep every placeholder figure in one source (`style.css` / `index.html` rate rows) so it can be replaced before launch.
 - **Do** let ultramarine own whole fields and let cream carry reading; keep vermilion for stamps and warnings.
 - **Do** use punch holes for state and count, with a text summary beside them for screen readers.
 - **Do** keep one authored motion moment (card settles, stamp lands) and respect `prefers-reduced-motion`.
@@ -212,4 +213,4 @@ A 6×4 registry on the hero (same on mobile) and a 10-column board on the facili
 - **Don't** place a kicker or tracked label above a heading.
 - **Don't** nest a card inside a printable panel; printed areas are flat blocks with square corners and hairlines.
 - **Don't** set body copy in Martian Mono, or display weight on section headings.
-- **Don't** imply the prices, address, phone, or availability are real; the board is labelled "simulasi · bukan data kasir".
+- **Don't** present the availability board as live kasir data; it is labelled as a simulation.

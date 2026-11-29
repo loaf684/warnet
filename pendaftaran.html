@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cetak kartu member — Warnet 100T</title>
-    <meta name="description" content="Isi formulir Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu cetak kartu member contoh dan konfirmasi ke operator lewat WhatsApp.">
+    <meta name="description" content="Isi formulir Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu cetak kartu member dan konfirmasi ke operator lewat WhatsApp.">
     <meta name="theme-color" content="#efe4cf">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3fbf'/%3E%3Cg fill='%23efe4cf'%3E%3Ccircle cx='16' cy='18' r='4'/%3E%3Ccircle cx='32' cy='18' r='4'/%3E%3Ccircle cx='48' cy='18' r='4'/%3E%3Ccircle cx='16' cy='32' r='4'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3Ccircle cx='48' cy='32' r='4'/%3E%3Ccircle cx='16' cy='46' r='4'/%3E%3Ccircle cx='32' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='48' cy='46' r='4' fill='%230b1220'/%3E%3C/svg%3E">
     <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,11 +110,11 @@
 
                         <label style="display:block;margin:1rem 0 .4rem">
                             <span class="mono">Persetujuan *</span>
-                            <span class="cek" style="margin-top:.4rem"><input type="checkbox" name="setuju" id="setuju" required> <span class="bantuan">Saya menyetujui aturan pemakaian dan tarif contoh di situs ini.</span></span>
+                            <span class="cek" style="margin-top:.4rem"><input type="checkbox" name="setuju" id="setuju" required> <span class="bantuan">Saya menyetujui aturan pemakaian dan tarif di situs ini.</span></span>
                             <span class="galat" id="galat-setuju" aria-live="polite"></span>
                         </label>
 
-                        <p class="nota__total"><span>Total contoh</span> <strong id="total-form">Rp0</strong></p>
+                        <p class="nota__total"><span>Total</span> <strong id="total-form">Rp0</strong></p>
 
                         <button class="tombol tombol--isi tombol--penuh" type="submit">Cetak kartu</button>
                         <p style="margin:.8rem 0 0">
@@ -133,13 +133,13 @@
                             <dl>
                                 <dt>Paket</dt><dd id="km-kelas">-</dd>
                                 <dt>Jumlah</dt><dd id="km-pc">-</dd>
-                                <dt>Total contoh</dt><dd id="km-total">-</dd>
+                                <dt>Total</dt><dd id="km-total">-</dd>
                                 <dt>Dicetak</dt><dd id="km-waktu">-</dd>
                             </dl>
                             <div class="punch" id="km-lubang" aria-hidden="true">
                                 <p class="punch__label mono">Lubang jam</p>
                             </div>
-                            <span class="cap">Contoh</span>
+                            <span class="cap" aria-hidden="true">Member</span>
                         </div>
                     </div>
 
@@ -171,7 +171,7 @@
                         </ul>
                     </section>
                     <section>
-                        <h2 style="font-size:1.15rem">Kontak (contoh)</h2>
+                        <h2 style="font-size:1.15rem">Kontak</h2>
                         <p>Telepon/WA <a href="tel:+6281200001000">0812-0000-1000</a><br>Email <a href="mailto:halo@warnet100t.id">halo@warnet100t.id</a><br>Jl. Merdeka No. 100, Bandung</p>
                     </section>
                 </aside>
@@ -184,7 +184,7 @@
             <div class="kaki__isi">
                 <div>
                     <p class="mono">Warnet 100T</p>
-                    <p>Kartu langganan untuk PC Reguler dan VIP. Tarif, alamat, dan kontak di situs ini masih contoh dan harus diganti sebelum dipakai.</p>
+                    <p>Kartu langganan untuk PC Reguler dan VIP. Buka 24 jam, operator selalu di meja depan.</p>
                 </div>
                 <div>
                     <h2>Navigasi</h2>
@@ -213,7 +213,7 @@
             </div>
             <div class="kaki__seri">
                 <span class="mono">&copy; <span data-tahun>2026</span> Warnet 100T · Kartu No. WR-0001</span>
-                <span class="mono">Data contoh · HTML, CSS, JavaScript tanpa framework</span>
+                <span class="mono">HTML, CSS, JavaScript tanpa framework</span>
             </div>
         </div>
     </footer>
