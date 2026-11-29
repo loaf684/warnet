@@ -323,35 +323,11 @@ select optgroup {
         "kaki  kaki";
     gap: clamp(.9rem, 2vw, 1.5rem) clamp(1.2rem, 3vw, 2.2rem);
     padding: clamp(1.4rem, 3.2vw, 2.6rem);
-    background:
-        linear-gradient(108deg,
-            transparent 34%,
-            rgba(255, 255, 255, .05) 46.5%,
-            rgba(255, 255, 255, .18) 47.5%,
-            rgba(255, 255, 255, .08) 52%,
-            transparent 70%),
-        var(--biru);
+    background: var(--biru);
     color: var(--kertas-tinggi);
     clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 30px, 100% 100%, 0 100%);
     border-radius: var(--die);
 }
-.kartu__cetak::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    border-radius: inherit;
-    background: linear-gradient(112deg,
-            transparent 42%,
-            rgba(255, 255, 255, .14) 48%,
-            rgba(255, 255, 255, .05) 54%,
-            transparent 60%);
-    transform: translateX(-85%);
-    pointer-events: none;
-    transition: transform .9s cubic-bezier(.16, 1, .3, 1);
-}
-.kartu-depan:hover .kartu__cetak::after { transform: translateX(85%); }
-
 .kartu__seri {
     grid-area: seri;
     display: flex;
@@ -1029,7 +1005,6 @@ select optgroup {
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .kartu-depan, .kartu-depan .cap { animation: none; }
-    .kartu__cetak::after { transition: none; }
 }
 
 /* --- Lebar ---------------------------------------------------------------- */

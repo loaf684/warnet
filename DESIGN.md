@@ -153,7 +153,7 @@ A 1180px container on a paper ground carrying a low-opacity fibre speckle. The h
 
 ## Elevation & Depth
 
-Hybrid and physical: only objects that sit on the counter cast shadows — the hero card, the printed member card, the tariff panel, and the photo prints. The clipped cards keep their shadow on an unclipped carrier (`drop-shadow` on the outer element, `clip-path` on the inner printed layer), so the shadow follows the die-cut silhouette instead of being cut away with it. Text, tables, forms, and nav are flat and separated by hairlines. There is no glass, no blur decoration, and no gradient chrome; lamination reads as one static low-opacity diagonal sheen plus the same band travelling once on hover.
+Hybrid and physical: only objects that sit on the counter cast shadows — the hero card, the printed member card, the tariff panel, and the photo prints. The clipped cards keep their shadow on an unclipped carrier (`drop-shadow` on the outer element, `clip-path` on the inner printed layer), so the shadow follows the die-cut silhouette instead of being cut away with it. Text, tables, forms, and nav are flat and separated by hairlines. There is no glass, no blur decoration, and no gradient chrome; the card is one flat ultramarine field, with lamination carried by its edge and shadow rather than a gloss overlay.
 
 ### Shadow Vocabulary
 - **Object on counter** (`0 34px 60px -38px rgba(23,20,16,.75), 0 2px 0 rgba(23,20,16,.08)`): the hero card and the tariff back-side.
