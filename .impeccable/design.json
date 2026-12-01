@@ -1,156 +1,89 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T13:40:00Z",
+  "generatedAt": "2026-12-01T09:00:00Z",
   "title": "Design System: Warnet 100T",
   "extensions": {
     "colorMeta": {
-      "biru-cetak": {
-        "role": "primary",
-        "displayName": "Ultramarine Card Ink",
-        "canonical": "oklch(43.8% 0.203 265)",
-        "tonalRamp": ["#010038", "#091b5f", "#233c82", "#405da6", "#607fcb", "#81a3f2", "#a4c7ff", "#daeeff"]
-      },
-      "cap-karet": {
-        "role": "secondary",
-        "displayName": "Rubber Stamp Vermilion",
-        "canonical": "oklch(56.5% 0.176 33)",
-        "tonalRamp": ["#270000", "#4c0200", "#6f271c", "#94483a", "#b9695a", "#df8c7c", "#ffaf9f", "#ffe1d7"]
-      },
-      "kertas-pulp": {
-        "role": "neutral",
-        "displayName": "Pulp Stock",
-        "canonical": "oklch(92.2% 0.03 82)",
-        "tonalRamp": ["#0e0b04", "#29241b", "#474137", "#666156", "#888276", "#aaa498", "#cfc8bc", "#f2eee7"]
-      },
-      "tinta": {
-        "role": "neutral",
-        "displayName": "Press Black",
-        "canonical": "oklch(19.3% 0.009 75)",
-        "tonalRamp": ["#0c0b09", "#272522", "#44423f", "#63615e", "#84827f", "#a7a5a1", "#cbc9c5", "#f0eeec"]
-      },
-      "garis-kertas": {
-        "role": "neutral",
-        "displayName": "Rule Tan",
-        "canonical": "oklch(77.8% 0.051 82)",
-        "tonalRamp": ["#100a01", "#2c2413", "#4a412f", "#69604d", "#8b816e", "#aea490", "#d2c8b3", "#f4eee2"]
-      },
-      "lubang": {
-        "role": "neutral",
-        "displayName": "Hole Void",
-        "canonical": "oklch(22.3% 0.051 265)",
-        "tonalRamp": ["#060b17", "#1e2534", "#3a4253", "#596173", "#7a8295", "#9ca5b9", "#c0c9de", "#e9effa"]
-      }
+      "teks": { "role": "neutral", "displayName": "Teks", "canonical": "#222222", "tonalRamp": ["#111111", "#3a3a3a", "#5c5c5c", "#7f7f7f", "#a1a1a1", "#c4c4c4", "#e6e6e6", "#f7f7f7"] },
+      "latar": { "role": "neutral", "displayName": "Latar", "canonical": "#ffffff", "tonalRamp": ["#1a1a1a", "#3d3d3d", "#606060", "#838383", "#a6a6a6", "#c9c9c9", "#ebebeb", "#ffffff"] },
+      "latar-lembut": { "role": "neutral", "displayName": "Latar Lembut", "canonical": "#f8f8f8", "tonalRamp": ["#171717", "#3a3a3a", "#5d5d5d", "#808080", "#a3a3a3", "#c6c6c6", "#e9e9e9", "#f8f8f8"] },
+      "garis": { "role": "neutral", "displayName": "Garis", "canonical": "#dddddd", "tonalRamp": ["#141414", "#373737", "#5a5a5a", "#7d7d7d", "#a0a0a0", "#c3c3c3", "#e6e6e6", "#dddddd"] },
+      "aksen": { "role": "primary", "displayName": "Biru Aksen", "canonical": "#2563eb", "tonalRamp": ["#000f4d", "#00237a", "#0040a8", "#1f5ed6", "#4f83df", "#82a9e8", "#b4cfF2", "#e8f0fc"] },
+      "galat": { "role": "secondary", "displayName": "Galat", "canonical": "#b00020", "tonalRamp": ["#3a0009", "#6b0013", "#9c001c", "#cd0025", "#e64a63", "#ef8091", "#f6b6c0", "#fdecef"] }
     },
     "typographyMeta": {
-      "display": { "displayName": "Card Name", "purpose": "The site name on the hero card only; never a section heading." },
-      "headline": { "displayName": "Section Headline", "purpose": "Section and page titles in sentence case, left aligned." },
-      "body": { "displayName": "Reading Copy", "purpose": "Copy at 17px with a ≤65ch measure." },
-      "label": { "displayName": "Field Label", "purpose": "Uppercase mono for card fields, table heads, counters, timestamps." }
+      "judul": { "displayName": "Judul", "purpose": "Judul halaman di bagian atas." },
+      "subjudul": { "displayName": "Subjudul", "purpose": "Judul tiap bagian." },
+      "isi": { "displayName": "Isi", "purpose": "Paragraf, tabel, dan label pada 16px." }
     },
-    "shadows": [
-      { "name": "object-on-counter", "value": "0 34px 60px -38px rgba(23,20,16,.75), 0 2px 0 rgba(23,20,16,.08)", "purpose": "Hero card and the ultramarine tariff back-side." },
-      { "name": "printed-card", "value": "0 34px 60px -38px rgba(23,20,16,.75)", "purpose": "Member card produced by the enrollment form." },
-      { "name": "photo-print", "value": "0 12px 24px -20px rgba(23,20,16,.8)", "purpose": "Gallery photo prints only." }
-    ],
-    "motion": [
-      { "name": "card-settles", "value": "cubic-bezier(.16,1,.3,1) 780ms", "purpose": "The single authored entrance: the hero card seats onto the counter." },
-      { "name": "stamp-lands", "value": "cubic-bezier(.16,1,.3,1) 280ms delay 80ms", "purpose": "The shop stamp presses onto the rate block." },
-      { "name": "state-swap", "value": "150ms ease", "purpose": "Button and nav field inversion; no transform bounce." }
-    ],
+    "shadows": [],
+    "motion": [],
     "breakpoints": [
-      { "name": "sm", "value": "640px" },
-      { "name": "md", "value": "860px" },
-      { "name": "lg", "value": "1000px" }
+      { "name": "satu-kolom", "value": "720px" }
     ]
   },
   "components": [
     {
-      "name": "Print Button",
+      "name": "Tombol",
       "kind": "button",
-      "refersTo": "button-default",
-      "description": "Default action: a printed cream rectangle with an ink border that inverts on hover.",
-      "html": "<a class=\"ds-btn\" href=\"#\">Pesan meja</a>",
-      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; padding: .78rem 1.15rem; border: 1.5px solid #171410; border-radius: 3px; background: #f7f0e1; color: #171410; font: 600 .95rem/1.2 Archivo, Segoe UI, system-ui, sans-serif; text-decoration: none; cursor: pointer; transition: background-color .15s ease, color .15s ease; } .ds-btn:hover { background: #171410; color: #efe4cf; } .ds-btn:focus-visible { outline: 2px solid #1d3fbf; outline-offset: 2px; } .ds-btn:active { transform: translateY(1px); }"
+      "refersTo": "tombol",
+      "description": "Tombol utama: latar biru, teks putih, radius 4px.",
+      "html": "<a class=\"ds-tombol\" href=\"#\">Pesan meja via WhatsApp</a>",
+      "css": ".ds-tombol { display: inline-block; padding: 8px 14px; border: 1px solid #2563eb; border-radius: 4px; background: #2563eb; color: #ffffff; text-decoration: none; font: inherit; } .ds-tombol:hover { background: #1d4ed8; } .ds-tombol:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }"
     },
     {
-      "name": "Ultramarine Action",
+      "name": "Tombol Polos",
       "kind": "button",
-      "refersTo": "button-isi",
-      "description": "Primary conversion action: ultramarine fill, cream knocked-out label.",
-      "html": "<button class=\"ds-btn-isi\" type=\"button\">Kirim ke operator</button>",
-      "css": ".ds-btn-isi { display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: .78rem 1.15rem; border: 1.5px solid #1d3fbf; border-radius: 3px; background: #1d3fbf; color: #f7f0e1; font: 600 .95rem/1.2 Archivo, Segoe UI, system-ui, sans-serif; cursor: pointer; transition: background-color .15s ease; } .ds-btn-isi:hover { background: #16308f; border-color: #16308f; } .ds-btn-isi:focus-visible { outline: 2px solid #1d3fbf; outline-offset: 2px; }"
+      "refersTo": "tombol-polos",
+      "description": "Tombol kedua: latar putih, teks dan bingkai biru.",
+      "html": "<a class=\"ds-tombol-polos\" href=\"#\">Daftar member</a>",
+      "css": ".ds-tombol-polos { display: inline-block; padding: 8px 14px; border: 1px solid #2563eb; border-radius: 4px; background: #ffffff; color: #2563eb; text-decoration: none; font: inherit; } .ds-tombol-polos:hover { background: #f2f6ff; }"
     },
     {
-      "name": "Nav Field",
-      "kind": "nav",
-      "refersTo": "nav-field",
-      "description": "Navigation as printed field labels; the current page is a filled black field.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-medan\" href=\"#\">Beranda</a><a class=\"ds-medan ds-medan-aktif\" href=\"#\">Fasilitas</a><a class=\"ds-medan\" href=\"#\">Daftar</a></nav>",
-      "css": ".ds-nav { display: flex; gap: .35rem; } .ds-medan { display: block; padding: .42rem .62rem; border: 1px solid #c6b592; border-radius: 2px; color: #171410; font-family: 'Martian Mono', Consolas, monospace; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; } .ds-medan:hover { border-color: #171410; background: #f7f0e1; } .ds-medan-aktif { background: #171410; border-color: #171410; color: #efe4cf; } .ds-medan:focus-visible { outline: 2px solid #1d3fbf; outline-offset: 2px; }"
-    },
-    {
-      "name": "Filter Tab",
-      "kind": "chip",
-      "refersTo": "nav-field",
-      "description": "Facility filter: a printed tab strip, filled black when active.",
-      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab ds-tab-aktif\" type=\"button\">Semua</button><button class=\"ds-tab\" type=\"button\">Ruang</button></div>",
-      "css": ".ds-tabs { display: flex; flex-wrap: wrap; gap: .4rem; } .ds-tab { padding: .4rem .75rem; border: 1px solid #c6b592; border-radius: 2px; background: transparent; color: #4a4136; font-family: 'Martian Mono', Consolas, monospace; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; } .ds-tab:hover { border-color: #171410; color: #171410; } .ds-tab-aktif { background: #171410; border-color: #171410; color: #efe4cf; }"
-    },
-    {
-      "name": "Ruled Field",
+      "name": "Kolom Isian",
       "kind": "input",
-      "refersTo": "field",
-      "description": "Form input as a ruled line on paper, with an ultramarine focus rule.",
-      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Nama lengkap</span><input type=\"text\" value=\"Budi Santoso\"></label>",
-      "css": ".ds-field { display: grid; gap: .2rem; } .ds-field-label { font-family: 'Martian Mono', Consolas, monospace; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: #4a4136; } .ds-field input { width: 100%; padding: .55rem .1rem; border: 0; border-bottom: 1.5px solid #4a4136; border-radius: 0; background: transparent; color: #171410; font: 500 1rem/1.4 Archivo, Segoe UI, system-ui, sans-serif; } .ds-field input:focus { outline: 0; border-bottom-color: #1d3fbf; box-shadow: 0 2px 0 0 #1d3fbf; }"
+      "refersTo": "kolom-isian",
+      "description": "Isian teks biasa dengan bingkai 1px dan label di atasnya.",
+      "html": "<label class=\"ds-label\">Nama lengkap<input class=\"ds-input\" type=\"text\" value=\"Budi Santoso\"><span class=\"ds-error\"></span></label>",
+      "css": ".ds-label { display: block; margin-bottom: 12px; font: 16px/1.6 system-ui, Arial, sans-serif; color: #222222; } .ds-input { display: block; width: 100%; margin-top: 4px; padding: 8px; border: 1px solid #cccccc; border-radius: 4px; background: #ffffff; color: #222222; font: inherit; } .ds-input:focus { outline: 2px solid #2563eb; outline-offset: 1px; } .ds-error { display: block; min-height: 1.1em; color: #b00020; font-size: 0.85rem; }"
     },
     {
-      "name": "Punch Grid",
-      "kind": "custom",
-      "description": "The signature state device: intact holes are the card's own ink under a cream registry ring, punched holes a recessed void with a lit rim.",
-      "html": "<div class=\"ds-punch\" role=\"img\" aria-label=\"14 dari 24 jam terpakai\"><span class=\"ds-lubang ds-lubang-isi\"></span><span class=\"ds-lubang ds-lubang-isi\"></span><span class=\"ds-lubang ds-lubang-isi\"></span><span class=\"ds-lubang\"></span><span class=\"ds-lubang\"></span><span class=\"ds-lubang\"></span><span class=\"ds-lubang\"></span><span class=\"ds-lubang\"></span></div>",
-      "css": ".ds-punch { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem .3rem; max-width: 220px; } .ds-lubang { aspect-ratio: 1; border-radius: 50%; background: #1d3fbf; box-shadow: inset 0 0 0 1px rgba(247,240,225,.55); } .ds-lubang-isi { background: #050a14; box-shadow: inset 0 3px 4px rgba(0,0,0,.95), inset 0 -1px 0 rgba(239,228,207,.4), 0 1px 0 rgba(239,228,207,.14); }"
-    },
-    {
-      "name": "Tariff Back-Side",
+      "name": "Tabel",
       "kind": "card",
-      "description": "The card's back printed ultramarine: cream knocked-out type, hairline rows, dotted-leader prices.",
-      "html": "<div class=\"ds-tarif\"><p class=\"ds-tarif-baris\"><span>Reguler / jam</span><i class=\"ds-titik\"></i><span class=\"ds-angka\">Rp5.000</span></p><p class=\"ds-tarif-baris\"><span>VIP / jam</span><i class=\"ds-titik\"></i><span class=\"ds-angka\">Rp8.000</span></p></div>",
-      "css": ".ds-tarif { padding: 1.4rem; border-radius: 16px; background: #1d3fbf; color: #f7f0e1; font-family: Archivo, Segoe UI, system-ui, sans-serif; } .ds-tarif-baris { display: flex; align-items: baseline; margin: 0; padding: .7rem 0; border-bottom: 1px solid rgba(247,240,225,.28); font-size: 1rem; } .ds-titik { flex: 1; height: 1px; margin: 0 .55rem .42em; background-image: radial-gradient(circle, rgba(247,240,225,.8) 1px, transparent 1.1px); background-size: 6px 2px; background-repeat: repeat-x; } .ds-angka { font-family: 'Martian Mono', Consolas, monospace; font-weight: 700; }"
+      "description": "Tabel biasa untuk tarif dan spesifikasi.",
+      "html": "<table class=\"ds-tabel\"><thead><tr><th>Kelas</th><th>Paket</th><th>Tarif</th></tr></thead><tbody><tr><td>Reguler</td><td>1 jam</td><td>Rp5.000</td></tr><tr><td>VIP</td><td>3 jam</td><td>Rp20.000</td></tr></tbody></table>",
+      "css": ".ds-tabel { width: 100%; border-collapse: collapse; margin: 12px 0; font: 16px/1.6 system-ui, Arial, sans-serif; color: #222222; } .ds-tabel th, .ds-tabel td { border: 1px solid #dddddd; padding: 8px 10px; text-align: left; } .ds-tabel th { background: #f2f2f2; }"
+    },
+    {
+      "name": "Kotak Hasil",
+      "kind": "card",
+      "description": "Kotak untuk hasil kalkulator dan nomor member.",
+      "html": "<div class=\"ds-hasil\"><ul><li><span>Paket VIP 3 jam</span><span>Rp20.000</span></li><li><span>2 PC</span><span>Rp40.000</span></li></ul><p class=\"ds-total\"><span>Total</span><span>Rp40.000</span></p></div>",
+      "css": ".ds-hasil { border: 1px solid #dddddd; border-radius: 4px; padding: 14px; background: #fafafa; font: 16px/1.6 system-ui, Arial, sans-serif; color: #222222; } .ds-hasil ul { margin: 0; padding: 0; list-style: none; } .ds-hasil li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid #eeeeee; } .ds-total { display: flex; justify-content: space-between; margin: 12px 0 0; font-weight: 700; }"
     }
   ],
   "narrative": {
-    "northStar": "The Laminated Counter",
-    "overview": "The site is a single physical object on a warnet counter: a laminated membership card, printed in one ultramarine ink on pulp stock, carrying a rate block, a punch grid for hours used, a signature strip, and one rubber stamp. Pages are the card's sides and the papers that travel with it — the back-side tariff sheet, the punched availability board, the printed enrollment form that produces a card of your own. Nothing floats: a figure sits on a ruled line, a section is separated by a hairline, and one stamp marks the printed surface.",
+    "northStar": "Tugas Kuliah yang Rapi",
+    "overview": "Situs ini sengaja dibuat seperti pekerjaan mata kuliah HTML/CSS/JavaScript: satu berkas CSS datar, tata letak satu kolom dengan lebar maksimum 960px, warna dasar hitam-putih dengan satu warna aksen biru, tanpa font kustom, tanpa animasi, dan tanpa efek (tanpa gradien, bayangan, atau sudut dekoratif). Tujuan permintaan pengguna: terlihat sederhana dan mudah dibaca, bukan seperti hasil template atau alat desain.",
     "keyCharacteristics": [
-      "Paper stock as the page ground, with a faint paper-fibre speckle.",
-      "Ultramarine printed fields carry the offer; cream paper carries the reading.",
-      "Punch holes are both ornament and state: one hole = one PC or one hour.",
-      "Prices and status figures are tabular, dotted-leader aligned, and marked as examples.",
-      "One authored motion: the card settles onto the counter and the stamp lands."
+      "Satu warna aksen (#2563eb) dipakai untuk tombol, tautan, dan garis tabel.",
+      "Semua jarak memakai angka bulat (8/16/24px); tidak ada nilai clamp atau variabel rumit.",
+      "Isi halaman dibagi dengan garis 1px #eeeeee antar bagian.",
+      "Tidak ada JavaScript untuk tampilan; JS hanya untuk kalkulator, angka sisa PC, dan formulir."
     ],
-    "rules": [
-      { "name": "The Two Inks Rule", "body": "Ultramarine and vermilion never share a text block. Ultramarine prints fields and actions; vermilion only stamps, warns, and marks examples.", "section": "colors" },
-      { "name": "The Lamp Rule", "body": "Dark mode is a lighting condition of the same card, not a second palette. Hues stay, paper becomes the table, and the card keeps its ink.", "section": "colors" },
-      { "name": "The Tabular Rule", "body": "Every figure in the interface — price, hour, PC count, serial, clock — is set in Martian Mono with tabular figures and right-aligned against its dotted leader.", "section": "typography" },
-      { "name": "The One Voice Rule", "body": "Display weight belongs to the card name. Section headings stay at headline weight so the card keeps its hierarchy.", "section": "typography" },
-      { "name": "The Flat Paper Rule", "body": "If it is printed rather than placed, it casts no shadow. Shadows belong to objects, never to panels of text.", "section": "elevation" }
-    ],
+    "rules": [],
     "dos": [
-      "Do put every countable figure in Martian Mono, tabular, aligned to a dotted leader.",
-      "Do keep the stamp as a printed mark with a real job — 24 JAM on the rate block, MEMBER on the card — never as a data caveat or decorative flourish.",
-      "Do keep every placeholder figure in one source so it can be replaced before launch.",
-      "Do let ultramarine own whole fields and let cream carry reading; keep vermilion for stamps and warnings.",
-      "Do use punch holes for state and count, with a text summary beside them for screen readers.",
-      "Do keep one authored motion moment (card settles, stamp lands) and respect prefers-reduced-motion."
+      "Do pakai satu warna aksen dan ukuran jarak bulat (8/16/24px).",
+      "Do pakai tabel untuk tarif dan spesifikasi, dan daftar untuk fasilitas.",
+      "Do simpan semua aturan tampilan di style.css; JS hanya untuk perilaku.",
+      "Do beri alt pada gambar dan label eksplisit pada setiap isian."
     ],
     "donts": [
-      "Don't add gradient buttons, glowing edges, glass panels, or rounded icon tiles; they belong to the category default this world replaces.",
-      "Don't use emoji or unicode glyphs as icons; icons are drawn SVG at one stroke weight.",
-      "Don't place a kicker or tracked label above a heading.",
-      "Don't nest a card inside a printable panel; printed areas are flat blocks with square corners and hairlines.",
-      "Don't set body copy in Martian Mono, or display weight on section headings.",
-      "Don't present the availability board as live kasir data; it is labelled as a simulation."
+      "Don't menambah font kustom, animasi, transisi, atau box-shadow.",
+      "Don't memakai gradien, clip-path, atau efek kilau.",
+      "Don't menambah mode gelap atau pengalih tema.",
+      "Don't membungkus segalanya dalam kartu-kartu bersarang; pakai bagian dan tabel biasa.",
+      "Don't memperkenalkan CSS custom property, color-mix, atau nilai clamp untuk tampilan sederhana ini."
     ]
   }
 }

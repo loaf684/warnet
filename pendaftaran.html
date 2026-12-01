@@ -3,221 +3,132 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daftar member — Warnet 100T</title>
-    <meta name="description" content="Isi formulir Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu buat kartu member dan konfirmasi ke operator lewat WhatsApp.">
-    <meta name="theme-color" content="#efe4cf">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3fbf'/%3E%3Cg fill='%23efe4cf'%3E%3Ccircle cx='16' cy='18' r='4'/%3E%3Ccircle cx='32' cy='18' r='4'/%3E%3Ccircle cx='48' cy='18' r='4'/%3E%3Ccircle cx='16' cy='32' r='4'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3Ccircle cx='48' cy='32' r='4'/%3E%3Ccircle cx='16' cy='46' r='4'/%3E%3Ccircle cx='32' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='48' cy='46' r='4' fill='%230b1220'/%3E%3C/svg%3E">
-    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Daftar Member — Warnet 100T</title>
+    <meta name="description" content="Formulir pendaftaran member Warnet 100T: pilih paket dan jumlah PC, lihat total, lalu konfirmasi ke operator lewat WhatsApp.">
     <link rel="stylesheet" href="style.css">
-    <script>
-        try {
-            var c = JSON.parse(localStorage.getItem("warnet100t:cahaya"));
-            document.documentElement.dataset.cahaya = c === "malam" ? "malam" : "siang";
-        } catch (e) { document.documentElement.dataset.cahaya = "siang"; }
-    </script>
 </head>
 <body>
-    <a class="lewati" href="#konten">Lewati ke konten</a>
-
-    <header class="pita">
-        <div class="wrap pita__isi">
-            <a class="merek" href="index.html">
-                <span class="merek__nama">WARNET 100T</span>
-            </a>
-            <button class="tombol-ikon nav-aktif" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-            </button>
-            <nav class="nav" id="menu" aria-label="Menu utama">
-                <ul class="nav__daftar">
-                    <li><a class="medan" href="index.html">Beranda</a></li>
-                    <li><a class="medan" href="fasilitas.html">Fasilitas</a></li>
-                    <li><a class="medan" href="pendaftaran.html">Daftar</a></li>
+    <header>
+        <div class="wrap">
+            <a class="brand" href="index.html">Warnet 100T</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="fasilitas.html">Fasilitas</a></li>
+                    <li><a class="active" href="pendaftaran.html">Daftar Member</a></li>
                 </ul>
             </nav>
-            <div class="pita__alat">
-                <button class="tombol-ikon" type="button" data-cahaya-toggle aria-pressed="false" aria-label="Nyalakan lampu meja (mode malam)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
-                    <span class="sr" data-cahaya-label>Lampu meja</span>
-                </button>
-                <button class="tombol-ikon" type="button" data-sound-toggle aria-pressed="false" aria-label="Nyalakan musik latar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9H4z"/><path d="M16 8a5 5 0 0 1 0 8"/></svg>
-                    <span class="sr" data-sound-label>Musik</span>
-                </button>
-                <a class="tombol tombol--kecil" href="#formulir"><span class="label-panjang">Isi formulir</span><span class="label-pendek">Isi</span></a>
-            </div>
         </div>
     </header>
 
-    <main id="konten">
-        <section class="halaman-kepala">
-            <div class="wrap">
-                <h1>Daftar member</h1>
-                <p>Isi data dan pilih paket. Setelah dikirim, kartu member dengan nomor sendiri muncul di halaman ini, siap ditunjukkan di kasir.</p>
-            </div>
+    <main class="wrap">
+        <section class="hero">
+            <h1>Daftar member</h1>
+            <p>Isi data dan pilih paket. Setelah dikirim, nomor member muncul di halaman ini dan bisa ditunjukkan di kasir.</p>
         </section>
 
-        <section class="bagian" id="formulir">
-            <div class="wrap lembar-daftar">
+        <section>
+            <div class="dua-kolom">
                 <div>
-                    <form class="formulir" id="form-member" novalidate>
-                        <div class="formulir__kepala">
-                            <h2>Data Anda</h2>
-                            <span class="mono">Tanda * wajib</span>
-                        </div>
-
-                        <div class="form-baris">
-                            <label>
-                                <span class="mono">Nama lengkap *</span>
-                                <input type="text" name="nama" id="nama" autocomplete="name" required placeholder="Budi Santoso">
-                                <span class="galat" id="galat-nama" aria-live="polite"></span>
-                            </label>
-                            <label>
-                                <span class="mono">HP / WhatsApp *</span>
-                                <input type="tel" name="hp" id="hp" inputmode="tel" autocomplete="tel" required placeholder="081234567890">
-                                <span class="galat" id="galat-hp" aria-live="polite"></span>
-                            </label>
-                        </div>
-
-                        <div class="form-baris">
-                            <label>
-                                <span class="mono">Email (opsional)</span>
-                                <input type="email" name="email" id="email" autocomplete="email" placeholder="nama@email.com">
-                                <span class="galat" id="galat-email" aria-live="polite"></span>
-                            </label>
-                            <label>
-                                <span class="mono">Paket *</span>
-                                <select name="paket" id="paket" required>
-                                    <option value="">Pilih paket</option>
-                                </select>
-                                <span class="galat" id="galat-paket" aria-live="polite"></span>
-                            </label>
-                        </div>
-
-                        <div class="form-baris">
-                            <label>
-                                <span class="mono">Jumlah PC *</span>
-                                <input type="number" name="pc" id="pc" min="1" max="10" value="1" inputmode="numeric" required>
-                                <span class="galat" id="galat-pc" aria-live="polite"></span>
-                            </label>
-                            <label>
-                                <span class="mono">Catatan (opsional)</span>
-                                <input type="text" name="catatan" id="catatan" placeholder="Meja dekat jendela, datang 19.00">
-                            </label>
-                        </div>
-
-                        <label style="display:block;margin:1rem 0 .4rem">
-                            <span class="mono">Persetujuan *</span>
-                            <span class="cek" style="margin-top:.4rem"><input type="checkbox" name="setuju" id="setuju" required> <span class="bantuan">Saya menyetujui aturan pemakaian dan tarif di situs ini.</span></span>
-                            <span class="galat" id="galat-setuju" aria-live="polite"></span>
+                    <h2>Formulir pendaftaran</h2>
+                    <form id="form-member" novalidate>
+                        <label for="nama">Nama lengkap *
+                            <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Budi Santoso">
+                            <span class="error" id="error-nama"></span>
                         </label>
 
-                        <p class="nota__total"><span>Total</span> <strong id="total-form">Rp0</strong></p>
+                        <label for="hp">Nomor HP / WhatsApp *
+                            <input id="hp" name="hp" type="tel" autocomplete="tel" placeholder="081234567890">
+                            <span class="error" id="error-hp"></span>
+                        </label>
 
-                        <button class="tombol tombol--isi tombol--penuh" type="submit">Buat kartu</button>
-                        <p style="margin:.8rem 0 0">
-                            <a class="tombol tombol--penuh" id="form-wa" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Konfirmasi ke operator</a>
-                        </p>
-                        <p class="bantuan" style="margin-top:.9rem">Kartu tersimpan dan bisa dibuka lagi dari riwayat di bawah.</p>
+                        <label for="email">Email (opsional)
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+                            <span class="error" id="error-email"></span>
+                        </label>
+
+                        <label for="paket">Paket *
+                            <select id="paket" name="paket">
+                                <option value="">Pilih paket</option>
+                            </select>
+                            <span class="error" id="error-paket"></span>
+                        </label>
+
+                        <label for="pc">Jumlah PC *
+                            <input id="pc" name="pc" type="number" min="1" max="10" value="1">
+                            <span class="error" id="error-pc"></span>
+                        </label>
+
+                        <label for="catatan">Catatan (opsional)
+                            <input id="catatan" name="catatan" type="text" placeholder="Meja dekat jendela, datang 19.00">
+                        </label>
+
+                        <label class="cek">
+                            <input type="checkbox" id="setuju" name="setuju">
+                            <span>Saya menyetujui aturan pemakaian dan tarif di situs ini. *</span>
+                        </label>
+                        <span class="error" id="error-setuju"></span>
+
+                        <p class="baris-total"><span>Total</span> <span id="total-form">Rp0</span></p>
+
+                        <button type="submit">Kirim pendaftaran</button>
+                        <a class="tombol polos" id="form-wa" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a>
                     </form>
-
-                    <div class="kartu-cetak">
-                        <div class="kartu-member" id="kartu-member" hidden>
-                            <div class="kartu-member__atas">
-                                <span class="mono">Warnet 100T · kartu member</span>
-                                <span class="mono" id="km-seri">WR-0000</span>
-                            </div>
-                            <p class="kartu-member__nama" id="km-nama">Nama pemegang kartu</p>
-                            <dl>
-                                <dt>Paket</dt><dd id="km-kelas">-</dd>
-                                <dt>Jumlah</dt><dd id="km-pc">-</dd>
-                                <dt>Total</dt><dd id="km-total">-</dd>
-                                <dt>Dicetak</dt><dd id="km-waktu">-</dd>
-                            </dl>
-                            <div class="punch" id="km-lubang" aria-hidden="true">
-                                <p class="punch__label mono">Lubang jam</p>
-                            </div>
-                            <span class="cap" aria-hidden="true">Member</span>
-                        </div>
-                    </div>
-
-                    <section class="bagian" style="padding-bottom:0">
-                        <h2 style="font-size:1.15rem">Kartu tersimpan</h2>
-                        <ul class="riwayat" id="riwayat">
-                            <li>Belum ada kartu tersimpan.</li>
-                        </ul>
-                        <p style="margin-top:1rem"><button class="tombol tombol--kecil" type="button" id="hapus-riwayat">Hapus riwayat kartu</button></p>
-                    </section>
                 </div>
 
-                <aside class="catatan-sisi">
-                    <section>
-                        <h2 style="font-size:1.15rem">Cara daftar</h2>
-                        <ol class="langkah">
-                            <li><strong>Isi data</strong>Nama dan nomor WhatsApp yang aktif agar operator bisa mengonfirmasi meja.</li>
-                            <li><strong>Pilih paket</strong>Total mengikuti tabel tarif Reguler dan VIP di beranda.</li>
-                            <li><strong>Simpan kartu</strong>Tekan Buat kartu, lalu kirim ringkasan ke operator lewat WhatsApp.</li>
-                        </ol>
-                    </section>
-                    <section>
-                        <h2 style="font-size:1.15rem">Keuntungan member</h2>
-                        <ul>
-                            <li>Potongan 10% setiap pemakaian.</li>
-                            <li>Prioritas meja favorit saat ramai.</li>
-                            <li>Gratis cetak 2 lembar per hari.</li>
-                            <li>Info turnamen lebih dulu.</li>
-                        </ul>
-                    </section>
-                    <section>
-                        <h2 style="font-size:1.15rem">Kontak</h2>
-                        <p>Telepon/WA <a href="tel:+6281200001000">0812-0000-1000</a><br>Email <a href="mailto:halo@warnet100t.id">halo@warnet100t.id</a><br>Jl. Merdeka No. 100, Bandung</p>
-                    </section>
+                <aside>
+                    <h2>Info</h2>
+                    <h3>Cara daftar</h3>
+                    <ol class="daftar-bersih">
+                        <li>Isi nama dan nomor WhatsApp yang aktif.</li>
+                        <li>Pilih paket dan jumlah PC.</li>
+                        <li>Kirim pendaftaran, lalu konfirmasi ke operator lewat WhatsApp.</li>
+                    </ol>
+                    <h3>Keuntungan member</h3>
+                    <ul class="daftar-bersih">
+                        <li>Potongan 10% setiap pemakaian.</li>
+                        <li>Prioritas meja favorit saat ramai.</li>
+                        <li>Gratis cetak 2 lembar per hari.</li>
+                    </ul>
+                    <h3>Kontak</h3>
+                    <p>Telepon/WA: <a href="tel:+6281200001000">0812-0000-1000</a><br>Email: <a href="mailto:halo@warnet100t.id">halo@warnet100t.id</a></p>
                 </aside>
             </div>
+
+            <div class="hasil" id="kartu-member" style="margin-top:20px" hidden>
+                <h3>Nomor member Anda</h3>
+                <p>Simpan nomor ini dan tunjukkan di kasir.</p>
+                <ul>
+                    <li><span>Nama</span> <span id="km-nama">-</span></li>
+                    <li><span>Nomor member</span> <span id="km-nomor">-</span></li>
+                    <li><span>Paket</span> <span id="km-paket">-</span></li>
+                    <li><span>Jumlah PC</span> <span id="km-pc">-</span></li>
+                    <li><span>Total</span> <span id="km-total">-</span></li>
+                    <li><span>Waktu daftar</span> <span id="km-waktu">-</span></li>
+                </ul>
+            </div>
+
+            <h3 style="margin-top:20px">Pendaftaran tersimpan</h3>
+            <ul class="daftar-bersih" id="riwayat">
+                <li>Belum ada pendaftaran.</li>
+            </ul>
+            <p><button type="button" id="hapus-riwayat">Hapus riwayat</button></p>
         </section>
     </main>
 
-    <footer class="kaki">
+    <footer>
         <div class="wrap">
-            <div class="kaki__isi">
-                <div>
-                    <p class="mono">Warnet 100T</p>
-                    <p>Warnet 24 jam untuk PC Reguler dan VIP. Operator selalu di meja depan.</p>
-                </div>
-                <div>
-                    <h2>Navigasi</h2>
-                    <ul>
-                        <li><a href="index.html">Beranda</a></li>
-                        <li><a href="fasilitas.html">Fasilitas</a></li>
-                        <li><a href="pendaftaran.html">Daftar member</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Layanan</h2>
-                    <ul>
-                        <li><a href="index.html#tarif">Tarif</a></li>
-                        <li><a href="index.html#hitung">Hitung biaya</a></li>
-                        <li><a href="fasilitas.html#ketersediaan">Ketersediaan PC</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Kontak</h2>
-                    <ul>
-                        <li>Jl. Merdeka No. 100, Bandung</li>
-                        <li><a href="tel:+6281200001000">0812-0000-1000</a></li>
-                        <li><a href="https://wa.me/6281200001000" target="_blank" rel="noopener">WhatsApp</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="kaki__seri">
-                <span class="mono">&copy; <span data-tahun>2026</span> Warnet 100T</span>
-            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="fasilitas.html">Fasilitas</a></li>
+                <li><a href="pendaftaran.html">Daftar member</a></li>
+            </ul>
+            <p>&copy; 2026 Warnet 100T</p>
         </div>
     </footer>
 
-    <audio id="bgm" src="scr/audio/cyber-zone.mp3" loop preload="none"></audio>
-    <div class="pesan" id="pesan" role="status" aria-live="polite" data-jenis="ok"></div>
+    <div class="pesan" id="pesan"></div>
 
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>

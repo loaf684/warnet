@@ -3,272 +3,114 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Fasilitas &amp; spesifikasi — Warnet 100T</title>
-    <meta name="description" content="Spesifikasi PC Reguler dan VIP Warnet 100T, daftar fasilitas ruang, aturan pemakaian, dan papan ketersediaan 30 PC.">
-    <meta name="theme-color" content="#efe4cf">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3fbf'/%3E%3Cg fill='%23efe4cf'%3E%3Ccircle cx='16' cy='18' r='4'/%3E%3Ccircle cx='32' cy='18' r='4'/%3E%3Ccircle cx='48' cy='18' r='4'/%3E%3Ccircle cx='16' cy='32' r='4'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3Ccircle cx='48' cy='32' r='4'/%3E%3Ccircle cx='16' cy='46' r='4'/%3E%3Ccircle cx='32' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='48' cy='46' r='4' fill='%230b1220'/%3E%3C/svg%3E">
-    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Fasilitas — Warnet 100T</title>
+    <meta name="description" content="Spesifikasi PC Reguler dan VIP, fasilitas ruang, aturan pemakaian, dan sisa PC kosong di Warnet 100T.">
     <link rel="stylesheet" href="style.css">
-    <script>
-        try {
-            var c = JSON.parse(localStorage.getItem("warnet100t:cahaya"));
-            document.documentElement.dataset.cahaya = c === "malam" ? "malam" : "siang";
-        } catch (e) { document.documentElement.dataset.cahaya = "siang"; }
-    </script>
 </head>
 <body>
-    <a class="lewati" href="#konten">Lewati ke konten</a>
-
-    <header class="pita">
-        <div class="wrap pita__isi">
-            <a class="merek" href="index.html">
-                <span class="merek__nama">WARNET 100T</span>
-            </a>
-            <button class="tombol-ikon nav-aktif" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-            </button>
-            <nav class="nav" id="menu" aria-label="Menu utama">
-                <ul class="nav__daftar">
-                    <li><a class="medan" href="index.html">Beranda</a></li>
-                    <li><a class="medan" href="fasilitas.html">Fasilitas</a></li>
-                    <li><a class="medan" href="pendaftaran.html">Daftar</a></li>
+    <header>
+        <div class="wrap">
+            <a class="brand" href="index.html">Warnet 100T</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a class="active" href="fasilitas.html">Fasilitas</a></li>
+                    <li><a href="pendaftaran.html">Daftar Member</a></li>
                 </ul>
             </nav>
-            <div class="pita__alat">
-                <button class="tombol-ikon" type="button" data-cahaya-toggle aria-pressed="false" aria-label="Nyalakan lampu meja (mode malam)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
-                    <span class="sr" data-cahaya-label>Lampu meja</span>
-                </button>
-                <button class="tombol-ikon" type="button" data-sound-toggle aria-pressed="false" aria-label="Nyalakan musik latar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9H4z"/><path d="M16 8a5 5 0 0 1 0 8"/></svg>
-                    <span class="sr" data-sound-label>Musik</span>
-                </button>
-                <a class="tombol tombol--kecil" href="pendaftaran.html"><span class="label-panjang">Pesan meja</span><span class="label-pendek">Pesan</span></a>
-            </div>
         </div>
     </header>
 
-    <main id="konten">
-        <section class="halaman-kepala">
-            <div class="wrap">
-                <h1>Ruang dan perangkat</h1>
-                <p>Dua kelas PC, satu ruang ber-AC, dan 30 unit yang dirawat rutin. Berikut spesifikasi, fasilitas, aturan, dan ketersediaan.</p>
-            </div>
+    <main class="wrap">
+        <section class="hero">
+            <h1>Fasilitas</h1>
+            <p>Dua kelas PC, satu ruang ber-AC, dan 30 unit yang dirawat rutin. Berikut spesifikasi, fasilitas, aturan, dan sisa PC kosong.</p>
         </section>
 
-        <section class="bagian" id="spesifikasi">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Reguler dan VIP</h2>
-                    <p>Semua unit sudah termasuk headset, keyboard, mouse, dan meja. Reguler untuk tugas dan game ringan; VIP untuk game berat, editing, dan monitor 144 Hz.</p>
-                </div>
-                <div class="spesifikasi">
-                    <article class="spesifikasi__kolom">
-                        <div class="spesifikasi__label">
-                            <strong>Reguler</strong>
-                            <span class="mono">Rp5.000 / jam</span>
-                        </div>
-                        <dl>
-                            <div><dt>Prosesor</dt><dd>Intel Core i3 / setara</dd></div>
-                            <div><dt>Memori</dt><dd>RAM 8 GB</dd></div>
-                            <div><dt>Grafis</dt><dd>Terintegrasi Intel UHD</dd></div>
-                            <div><dt>Monitor</dt><dd>21,5 inci · 60 Hz</dd></div>
-                            <div><dt>Penyimpanan</dt><dd>SSD 240 GB</dd></div>
-                            <div><dt>Jumlah unit</dt><dd>20 PC</dd></div>
-                        </dl>
-                        <a class="tombol" href="pendaftaran.html?paket=reguler&amp;jam=3&amp;pc=1">Pesan kelas Reguler</a>
-                    </article>
-                    <article class="spesifikasi__kolom spesifikasi__kolom--vip">
-                        <div class="spesifikasi__label">
-                            <strong>VIP</strong>
-                            <span class="mono">Rp8.000 / jam</span>
-                        </div>
-                        <dl>
-                            <div><dt>Prosesor</dt><dd>Intel Core i5 / setara</dd></div>
-                            <div><dt>Memori</dt><dd>RAM 16 GB</dd></div>
-                            <div><dt>Grafis</dt><dd>GTX 1660 · 6 GB</dd></div>
-                            <div><dt>Monitor</dt><dd>24 inci · 144 Hz</dd></div>
-                            <div><dt>Penyimpanan</dt><dd>SSD NVMe 512 GB</dd></div>
-                            <div><dt>Jumlah unit</dt><dd>10 PC</dd></div>
-                        </dl>
-                        <a class="tombol tombol--isi" href="pendaftaran.html?paket=vip&amp;jam=3&amp;pc=1">Pesan kelas VIP</a>
-                    </article>
-                </div>
-            </div>
+        <section id="spesifikasi">
+            <h2>Spesifikasi PC</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bagian</th>
+                        <th>Reguler</th>
+                        <th>VIP</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Prosesor</td><td>Intel Core i3 / setara</td><td>Intel Core i5 / setara</td></tr>
+                    <tr><td>Memori</td><td>RAM 8 GB</td><td>RAM 16 GB</td></tr>
+                    <tr><td>Kartu grafis</td><td>Terintegrasi Intel UHD</td><td>GTX 1660, 6 GB</td></tr>
+                    <tr><td>Monitor</td><td>21,5 inci, 60 Hz</td><td>24 inci, 144 Hz</td></tr>
+                    <tr><td>Penyimpanan</td><td>SSD 240 GB</td><td>SSD NVMe 512 GB</td></tr>
+                    <tr><td>Jumlah unit</td><td>20 PC</td><td>10 PC</td></tr>
+                    <tr><td>Tarif</td><td>Rp5.000 / jam</td><td>Rp8.000 / jam</td></tr>
+                </tbody>
+            </table>
         </section>
 
-        <section class="bagian bagian--garis" id="daftar-fasilitas">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Fasilitas</h2>
-                    <p>Saring menurut kebutuhan. Semua bisa dicek saat datang.</p>
-                </div>
-                <div class="tab-saring" role="group" aria-label="Saring fasilitas">
-                    <button class="tab" type="button" data-saring="semua" aria-pressed="true">Semua</button>
-                    <button class="tab" type="button" data-saring="komputer" aria-pressed="false">Komputer</button>
-                    <button class="tab" type="button" data-saring="ruang" aria-pressed="false">Ruang</button>
-                    <button class="tab" type="button" data-saring="kenyamanan" aria-pressed="false">Kenyamanan</button>
-                    <button class="tab" type="button" data-saring="layanan" aria-pressed="false">Layanan</button>
-                </div>
-                <div class="daftar-fasilitas">
-                    <article class="fasilitas-baris" data-kategori="komputer">
-                        <h3>30 PC siap pakai</h3>
-                        <p>20 Reguler dan 10 VIP, diuji setiap pagi sebelum buka.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="komputer">
-                        <h3>Periferal gaming</h3>
-                        <p>Keyboard mekanikal, mouse 6400 DPI, dan mousepad lebar di setiap meja.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="komputer">
-                        <h3>Headset bersih</h3>
-                        <p>Ear cup dibersihkan dengan alkohol setelah pengguna selesai.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="ruang">
-                        <h3>Internet 100 Mbps</h3>
-                        <p>Serat optik simetris, dengan penyedia cadangan otomatis.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="ruang">
-                        <h3>WiFi untuk pengunjung</h3>
-                        <p>Akses WiFi gratis dari ponsel atau laptop sendiri, tanpa antre di meja operator.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="ruang">
-                        <h3>Area bebas asap</h3>
-                        <p>Ruang utama bebas asap rokok; area merokok ada di teras belakang.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="kenyamanan">
-                        <h3>AC dan sirkulasi</h3>
-                        <p>Empat unit AC inverter dan exhaust fan menjaga udara tetap segar saat penuh.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="kenyamanan">
-                        <h3>Kursi bermain</h3>
-                        <p>Kursi sandaran tinggi dengan penyangga lumbal; unit VIP memakai kursi reclining.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="kenyamanan">
-                        <h3>Colokan dan loker</h3>
-                        <p>Stop kontak untuk mengisi ponsel dan loker berbayar di dekat kasir.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="layanan">
-                        <h3>Kantin 24 jam</h3>
-                        <p>Mie instan, nasi goreng, kopi, dan camilan diantar ke meja.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="layanan">
-                        <h3>Print, scan, laminating</h3>
-                        <p>Cetak hitam putih dan warna, fotokopi, serta laminating A4.</p>
-                    </article>
-                    <article class="fasilitas-baris" data-kategori="layanan">
-                        <h3>Operator standby</h3>
-                        <p>Bantuan instal game, setelan akun, atau ganti perangkat, kapan saja.</p>
-                    </article>
-                </div>
-            </div>
+        <section id="daftar-fasilitas">
+            <h2>Fasilitas yang tersedia</h2>
+            <ul class="daftar-bersih">
+                <li>30 PC siap pakai, diuji setiap pagi sebelum buka.</li>
+                <li>Keyboard mekanikal, mouse 6400 DPI, dan mousepad lebar di setiap meja.</li>
+                <li>Headset yang dibersihkan setelah dipakai.</li>
+                <li>Internet 100 Mbps serat optik, dengan penyedia cadangan.</li>
+                <li>WiFi gratis untuk pengunjung yang membawa laptop atau ponsel.</li>
+                <li>Ruang utama bebas asap rokok, ada area merokok di teras belakang.</li>
+                <li>Empat unit AC inverter dan exhaust fan.</li>
+                <li>Kursi sandaran tinggi; unit VIP memakai kursi reclining.</li>
+                <li>Stop kontak untuk mengisi ponsel dan loker berbayar dekat kasir.</li>
+                <li>Kantin 24 jam: mie instan, nasi goreng, kopi, dan camilan.</li>
+                <li>Layanan print, scan, fotokopi, dan laminating A4.</li>
+                <li>Operator standby untuk bantuan instal game atau ganti perangkat.</li>
+            </ul>
         </section>
 
-        <section class="bagian" id="ketersediaan">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>PC kosong sekarang</h2>
-                    <p>Satu lubang satu PC; lubang tembus berarti sedang dipakai. Angka ini simulasi, bukan data kasir.</p>
-                </div>
-                <div class="papan-deret">
-                    <article class="papan" data-papan data-total="20" data-terpakai="11">
-                        <div class="papan__kepala">
-                            <h3>Reguler</h3>
-                            <p class="papan__kosong"><strong data-papan-kosong>9</strong> kosong</p>
-                        </div>
-                        <div class="papan__lubang" data-papan-lubang aria-hidden="true"></div>
-                        <p class="papan__meta mono">
-                            <span><span data-papan-total>20</span> PC · <span data-papan-status>Tersedia</span></span>
-                            <span>Diperbarui <span data-papan-waktu>--:--:--</span></span>
-                        </p>
-                        <p class="papan__ket">Simulasi · bukan data kasir</p>
-                    </article>
-                    <article class="papan" data-papan data-total="10" data-terpakai="6">
-                        <div class="papan__kepala">
-                            <h3>VIP</h3>
-                            <p class="papan__kosong"><strong data-papan-kosong>4</strong> kosong</p>
-                        </div>
-                        <div class="papan__lubang" data-papan-lubang aria-hidden="true"></div>
-                        <p class="papan__meta mono">
-                            <span><span data-papan-total>10</span> PC · <span data-papan-status>Tersedia</span></span>
-                            <span>Diperbarui <span data-papan-waktu>--:--:--</span></span>
-                        </p>
-                        <p class="papan__ket">Simulasi · bukan data kasir</p>
-                    </article>
-                </div>
-                <p style="margin-top:1.4rem">
-                    <button class="tombol tombol--kecil" type="button" data-papan-segar>Perbarui lubang</button>
-                </p>
-            </div>
+        <section id="ketersediaan">
+            <h2>PC kosong sekarang</h2>
+            <p id="sisa-reguler">Reguler: 9 dari 20 PC kosong.</p>
+            <p id="sisa-vip">VIP: 4 dari 10 PC kosong.</p>
+            <button type="button" id="segar">Perbarui</button>
+            <p class="ket" style="margin-top:12px">Angka ini simulasi, bukan data kasir.</p>
         </section>
 
-        <section class="bagian bagian--garis">
-            <div class="wrap dua-kolom">
-                <div>
-                    <h2>Aturan pemakaian</h2>
-                    <ul class="aturan">
-                        <li>Waktu dihitung sejak PC dinyalakan di meja Anda.</li>
-                        <li>Perpanjangan waktu dilakukan lewat operator sebelum waktu habis.</li>
-                        <li>Dilarang membuka situs terlarang, menyebar malware, atau mengubah setelan sistem.</li>
-                        <li>Simpan pekerjaan di flashdisk atau cloud; data lokal dibersihkan setiap malam.</li>
-                        <li>Anak di bawah 12 tahun didampingi orang tua.</li>
-                        <li>Barang bawaan bukan tanggung jawab pengelola; gunakan loker yang tersedia.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Cara mulai</h2>
-                    <ol class="langkah">
-                        <li><strong>Pesan atau datang</strong>Reservasi lewat WhatsApp atau formulir untuk mengunci meja favorit.</li>
-                        <li><strong>Pilih kelas</strong>Reguler untuk tugas dan game ringan, VIP untuk game berat dan editing.</li>
-                        <li><strong>Bayar di kasir</strong>Tunai, QRIS, atau transfer. Member dapat potongan 10%.</li>
-                    </ol>
-                    <a class="tombol tombol--isi" href="pendaftaran.html">Daftar member</a>
-                </div>
-            </div>
+        <section id="aturan">
+            <h2>Aturan pemakaian</h2>
+            <ul class="daftar-bersih">
+                <li>Waktu dihitung sejak PC dinyalakan di meja Anda.</li>
+                <li>Perpanjangan waktu dilakukan lewat operator sebelum waktu habis.</li>
+                <li>Dilarang membuka situs terlarang, menyebar malware, atau mengubah setelan sistem.</li>
+                <li>Simpan pekerjaan di flashdisk atau cloud; data lokal dibersihkan setiap malam.</li>
+                <li>Anak di bawah 12 tahun didampingi orang tua.</li>
+                <li>Barang bawaan bukan tanggung jawab pengelola; gunakan loker yang tersedia.</li>
+            </ul>
+        </section>
+
+        <section id="cara-mulai">
+            <h2>Cara mulai</h2>
+            <ol class="daftar-bersih">
+                <li>Pesan meja lewat WhatsApp atau datang langsung ke warnet.</li>
+                <li>Pilih kelas PC: Reguler untuk tugas dan game ringan, VIP untuk game berat dan editing.</li>
+                <li>Bayar di kasir dengan tunai, QRIS, atau transfer. Member dapat potongan 10%.</li>
+            </ol>
+            <p><a class="tombol" href="pendaftaran.html">Daftar member</a></p>
         </section>
     </main>
 
-    <footer class="kaki">
+    <footer>
         <div class="wrap">
-            <div class="kaki__isi">
-                <div>
-                    <p class="mono">Warnet 100T</p>
-                    <p>Warnet 24 jam untuk PC Reguler dan VIP. Operator selalu di meja depan.</p>
-                </div>
-                <div>
-                    <h2>Navigasi</h2>
-                    <ul>
-                        <li><a href="index.html">Beranda</a></li>
-                        <li><a href="fasilitas.html">Fasilitas</a></li>
-                        <li><a href="pendaftaran.html">Daftar member</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Layanan</h2>
-                    <ul>
-                        <li><a href="index.html#tarif">Tarif</a></li>
-                        <li><a href="index.html#hitung">Hitung biaya</a></li>
-                        <li><a href="fasilitas.html#ketersediaan">Ketersediaan PC</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Kontak</h2>
-                    <ul>
-                        <li>Jl. Merdeka No. 100, Bandung</li>
-                        <li><a href="tel:+6281200001000">0812-0000-1000</a></li>
-                        <li><a href="https://wa.me/6281200001000" target="_blank" rel="noopener">WhatsApp</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="kaki__seri">
-                <span class="mono">&copy; <span data-tahun>2026</span> Warnet 100T</span>
-            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="fasilitas.html">Fasilitas</a></li>
+                <li><a href="pendaftaran.html">Daftar member</a></li>
+            </ul>
+            <p>&copy; 2026 Warnet 100T</p>
         </div>
     </footer>
 
-    <audio id="bgm" src="scr/audio/cyber-zone.mp3" loop preload="none"></audio>
-    <div class="pesan" id="pesan" role="status" aria-live="polite" data-jenis="ok"></div>
+    <div class="pesan" id="pesan"></div>
 
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>

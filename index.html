@@ -3,321 +3,159 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Warnet 100T — Kartu langganan, tarif per jam</title>
-    <meta name="description" content="Warnet 100T: kartu langganan warnet dengan tarif per jam untuk PC Reguler dan VIP, buka 24 jam, pesan meja lewat WhatsApp.">
-    <meta name="theme-color" content="#efe4cf">
-    <meta property="og:title" content="Warnet 100T — Kartu langganan, tarif per jam">
-    <meta property="og:description" content="PC Reguler Rp5.000/jam, VIP Rp8.000/jam. Buka 24 jam.">
-    <meta property="og:image" content="scr/img/war2.jpg">
-    <meta property="og:type" content="website">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231d3fbf'/%3E%3Cg fill='%23efe4cf'%3E%3Ccircle cx='16' cy='18' r='4'/%3E%3Ccircle cx='32' cy='18' r='4'/%3E%3Ccircle cx='48' cy='18' r='4'/%3E%3Ccircle cx='16' cy='32' r='4'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3Ccircle cx='48' cy='32' r='4'/%3E%3Ccircle cx='16' cy='46' r='4'/%3E%3Ccircle cx='32' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='48' cy='46' r='4' fill='%230b1220'/%3E%3C/svg%3E">
-    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Warnet 100T — Tarif dan Fasilitas</title>
+    <meta name="description" content="Warnet 100T: 20 PC Reguler dan 10 PC VIP, buka 24 jam, tarif per jam, bisa pesan lewat WhatsApp atau daftar member.">
     <link rel="stylesheet" href="style.css">
-    <script>
-        try {
-            var c = JSON.parse(localStorage.getItem("warnet100t:cahaya"));
-            document.documentElement.dataset.cahaya = c === "malam" ? "malam" : "siang";
-        } catch (e) { document.documentElement.dataset.cahaya = "siang"; }
-    </script>
 </head>
 <body>
-    <a class="lewati" href="#konten">Lewati ke konten</a>
-
-    <header class="pita">
-        <div class="wrap pita__isi">
-            <a class="merek" href="index.html">
-                <span class="merek__nama">WARNET 100T</span>
-            </a>
-            <button class="tombol-ikon nav-aktif" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu" aria-label="Buka menu navigasi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-            </button>
-            <nav class="nav" id="menu" aria-label="Menu utama">
-                <ul class="nav__daftar">
-                    <li><a class="medan" href="index.html">Beranda</a></li>
-                    <li><a class="medan" href="fasilitas.html">Fasilitas</a></li>
-                    <li><a class="medan" href="pendaftaran.html">Daftar</a></li>
+    <header>
+        <div class="wrap">
+            <a class="brand" href="index.html">Warnet 100T</a>
+            <nav>
+                <ul>
+                    <li><a class="active" href="index.html">Beranda</a></li>
+                    <li><a href="fasilitas.html">Fasilitas</a></li>
+                    <li><a href="pendaftaran.html">Daftar Member</a></li>
                 </ul>
             </nav>
-            <div class="pita__alat">
-                <button class="tombol-ikon" type="button" data-cahaya-toggle aria-pressed="false" aria-label="Nyalakan lampu meja (mode malam)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
-                    <span class="sr" data-cahaya-label>Lampu meja</span>
-                </button>
-                <button class="tombol-ikon" type="button" data-sound-toggle aria-pressed="false" aria-label="Nyalakan musik latar">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9H4z"/><path d="M16 8a5 5 0 0 1 0 8"/></svg>
-                    <span class="sr" data-sound-label>Musik</span>
-                </button>
-                <a class="tombol tombol--kecil" href="pendaftaran.html"><span class="label-panjang">Pesan meja</span><span class="label-pendek">Pesan</span></a>
-            </div>
         </div>
     </header>
 
-    <main id="konten">
-        <section class="meja">
-            <div class="wrap">
-                <article class="kartu-depan" aria-label="Kartu langganan Warnet 100T">
-                    <div class="kartu__cetak">
-                    <h1 class="kartu__nama">Warnet<br>100T</h1>
-                    <div class="kartu__seri mono">
-                        <span>BERLAKU 24 JAM</span>
-                    </div>
-                    <p class="kartu__jenis mono">Reguler &amp; VIP · Buka 24 jam · Jl. Merdeka No. 100</p>
+    <main class="wrap">
+        <section class="hero">
+            <h1>Warnet 100T</h1>
+            <p>Warnet di Jl. Merdeka No. 100, buka 24 jam. Ada 20 PC Reguler dan 10 PC VIP dengan internet 100 Mbps, ruang ber-AC, dan layanan kantin.</p>
+            <p>
+                <a class="tombol" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Pesan meja via WhatsApp</a>
+                <a class="tombol polos" href="pendaftaran.html">Daftar member</a>
+            </p>
+        </section>
 
-                    <div class="tarif-cetak">
-                        <p class="baris"><span>Reguler / jam</span><i class="titik" aria-hidden="true"></i><span class="angka">Rp5.000</span></p>
-                        <p class="baris"><span>VIP / jam</span><i class="titik" aria-hidden="true"></i><span class="angka">Rp8.000</span></p>
-                        <p class="baris baris--kecil"><span>Paket 3 jam</span><i class="titik" aria-hidden="true"></i><span class="angka">Rp12.000 / Rp20.000</span></p>
-                        <span class="cap" aria-hidden="true">24 jam</span>
-                    </div>
+        <section id="tarif">
+            <h2>Tarif</h2>
+            <p>Harga per PC, sudah termasuk headset, keyboard, dan mouse. Member dapat potongan 10%, dan transaksi di atas Rp100.000 dapat tambahan 5%.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kelas</th>
+                        <th>Paket</th>
+                        <th>Tarif</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-paket data-kelas="reguler" data-jam="1" data-harga="5000">
+                        <td>Reguler</td>
+                        <td>1 jam — Core i3, RAM 8 GB, monitor 60 Hz</td>
+                        <td class="angka">Rp5.000</td>
+                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=1&amp;pc=1">Pilih</a></td>
+                    </tr>
+                    <tr data-paket data-kelas="reguler" data-jam="3" data-harga="12000">
+                        <td>Reguler</td>
+                        <td>3 jam — hemat Rp3.000, bonus air mineral</td>
+                        <td class="angka">Rp12.000</td>
+                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=3&amp;pc=1">Pilih</a></td>
+                    </tr>
+                    <tr data-paket data-kelas="reguler" data-jam="6" data-harga="20000">
+                        <td>Reguler</td>
+                        <td>6 jam — hemat Rp10.000, gratis cetak 2 lembar</td>
+                        <td class="angka">Rp20.000</td>
+                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=6&amp;pc=1">Pilih</a></td>
+                    </tr>
+                    <tr data-paket data-kelas="vip" data-jam="1" data-harga="8000">
+                        <td>VIP</td>
+                        <td>1 jam — Core i5, RAM 16 GB, GTX 1660, 144 Hz</td>
+                        <td class="angka">Rp8.000</td>
+                        <td><a href="pendaftaran.html?paket=vip&amp;jam=1&amp;pc=1">Pilih</a></td>
+                    </tr>
+                    <tr data-paket data-kelas="vip" data-jam="3" data-harga="20000">
+                        <td>VIP</td>
+                        <td>3 jam — kursi reclining, gratis 1 kopi atau teh</td>
+                        <td class="angka">Rp20.000</td>
+                        <td><a href="pendaftaran.html?paket=vip&amp;jam=3&amp;pc=1">Pilih</a></td>
+                    </tr>
+                    <tr data-paket data-kelas="vip" data-jam="6" data-harga="35000">
+                        <td>VIP</td>
+                        <td>6 jam — hemat Rp13.000, gratis 1 mie instan</td>
+                        <td class="angka">Rp35.000</td>
+                        <td><a href="pendaftaran.html?paket=vip&amp;jam=6&amp;pc=1">Pilih</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-                    <div class="punch" aria-label="14 dari 24 jam terpakai">
-                        <p class="punch__label mono">Jam terpakai</p>
-                        <p class="punch__hitung mono"><strong>14</strong>/24</p>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang" data-terpakai="true"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                        <span class="lubang"></span>
-                    </div>
+        <section id="kalkulator">
+            <h2>Kalkulator biaya</h2>
+            <form id="form-hitung">
+                <label for="durasi">Durasi dan kelas
+                    <select id="durasi" name="durasi">
+                        <option value="">Pilih durasi</option>
+                    </select>
+                </label>
+                <label for="jumlah">Jumlah PC
+                    <input id="jumlah" name="jumlah" type="number" min="1" max="10" value="1">
+                </label>
+                <label class="cek"><input type="checkbox" name="member" id="member"> Saya member (potongan 10%)</label>
+                <button type="submit">Hitung</button>
+            </form>
 
-                    <div class="kartu__kaki">
-                        <div class="tanda-tangan">
-                            <p class="mono kecil">Tanda tangan pemegang kartu</p>
-                            <span class="ttd" aria-hidden="true"></span>
-                        </div>
-                        <div class="kartu__aksi">
-                            <a class="tombol" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Pesan meja</a>
-                            <a class="tautan" href="pendaftaran.html">Daftar member</a>
-                        </div>
-                    </div>
-                    </div>
-                </article>
+            <div class="hasil" id="hasil" style="margin-top:16px">
+                <p class="ket">Pilih durasi dan jumlah PC, lalu tekan Hitung.</p>
             </div>
         </section>
 
-        <section class="bagian bagian--garis" id="tarif">
-            <div class="tarif__cetak">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Tarif dan paket</h2>
-                    <p>Enam paket tersedia. Harga per PC, sudah termasuk headset, keyboard, dan mouse. Member mendapat potongan 10%, transaksi di atas Rp100.000 dapat tambahan 5%.</p>
-                </div>
-                <div class="tarif-tabel" role="table" aria-label="Daftar paket dan tarif">
-                    <div class="tarif-baris tarif-baris--kepala" role="row">
-                        <span role="columnheader">Kelas</span>
-                        <span role="columnheader">Paket</span>
-                        <span role="columnheader" style="text-align:right">Tarif</span>
-                        <span role="columnheader" style="text-align:right">Ambil</span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="reguler" data-jam="1" data-harga="5000">
-                        <span class="tarif-baris__kelas" role="cell">Reguler</span>
-                        <span class="tarif-baris__nama" role="cell">1 jam <small>Core i3, RAM 8 GB, monitor 60 Hz</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp5.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=reguler&amp;jam=1&amp;pc=1">Pilih</a></span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="reguler" data-jam="3" data-harga="12000">
-                        <span class="tarif-baris__kelas" role="cell">Reguler</span>
-                        <span class="tarif-baris__nama" role="cell">3 jam <small>Hemat Rp3.000, bonus air mineral</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp12.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=reguler&amp;jam=3&amp;pc=1">Pilih</a></span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="reguler" data-jam="6" data-harga="20000">
-                        <span class="tarif-baris__kelas" role="cell">Reguler</span>
-                        <span class="tarif-baris__nama" role="cell">6 jam <small>Hemat Rp10.000, gratis cetak 2 lembar</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp20.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=reguler&amp;jam=6&amp;pc=1">Pilih</a></span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="vip" data-jam="1" data-harga="8000">
-                        <span class="tarif-baris__kelas" role="cell">VIP</span>
-                        <span class="tarif-baris__nama" role="cell">1 jam <small>Core i5, RAM 16 GB, GTX 1660, 144 Hz</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp8.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=vip&amp;jam=1&amp;pc=1">Pilih</a></span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="vip" data-jam="3" data-harga="20000">
-                        <span class="tarif-baris__kelas" role="cell">VIP</span>
-                        <span class="tarif-baris__nama" role="cell">3 jam <small>Kursi reclining, gratis 1 kopi atau teh</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp20.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=vip&amp;jam=3&amp;pc=1">Pilih</a></span>
-                    </div>
-                    <div class="tarif-baris" role="row" data-paket-card data-kelas="vip" data-jam="6" data-harga="35000">
-                        <span class="tarif-baris__kelas" role="cell">VIP</span>
-                        <span class="tarif-baris__nama" role="cell">6 jam <small>Hemat Rp13.000, gratis 1 mie instan</small></span>
-                        <span class="tarif-baris__harga" role="cell">Rp35.000</span>
-                        <span class="tarif-baris__aksi" role="cell"><a href="pendaftaran.html?paket=vip&amp;jam=6&amp;pc=1">Pilih</a></span>
-                    </div>
-                </div>
+        <section id="ruang">
+            <h2>Foto ruang</h2>
+            <div class="galeri">
+                <figure>
+                    <img src="scr/img/warnet-r-1.jpg" alt="Deretan PC ruang Reguler dengan kursi hitam">
+                    <figcaption class="ket">Ruang Reguler — 20 PC</figcaption>
+                </figure>
+                <figure>
+                    <img src="scr/img/war2.jpg" alt="Ruang VIP dengan PC bercahaya RGB">
+                    <figcaption class="ket">Ruang VIP — 10 PC</figcaption>
+                </figure>
+                <figure>
+                    <img src="scr/img/bisnis-warnet.jpg" alt="Pengunjung bermain game di warnet">
+                    <figcaption class="ket">Suasana warnet</figcaption>
+                </figure>
             </div>
-            </div>
+            <h3 style="margin-top:20px">Video suasana</h3>
+            <video class="video" src="scr/videos/warnet.mp4" controls preload="metadata"></video>
         </section>
 
-        <section class="bagian" id="hitung">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Hitung sebelum berangkat</h2>
-                    <p>Isi durasi dan jumlah PC; rincian di sebelah kanan menghitung tarif, diskon, dan total. Angka mengikuti tabel di atas.</p>
+        <section id="kunjungi">
+            <h2>Kunjungi kami</h2>
+            <div class="tiga-kolom">
+                <div>
+                    <h3>Alamat</h3>
+                    <p>Jl. Merdeka No. 100, Bandung. Sebelah minimarket, parkir motor di depan.</p>
                 </div>
-                <div class="lembar-hitung">
-                    <form class="medan-isi" id="kalkulator" novalidate>
-                        <label>
-                            <span class="mono">Durasi &amp; kelas</span>
-                            <select name="durasi" id="durasi">
-                                <option value="">Pilih durasi</option>
-                            </select>
-                        </label>
-                        <label>
-                            <span class="mono">Jumlah PC</span>
-                            <input type="number" name="jumlah" id="jumlah" min="1" max="10" value="1" inputmode="numeric">
-                        </label>
-                        <label class="cek">
-                            <input type="checkbox" name="member">
-                            <span>Saya member (potongan 10%)</span>
-                        </label>
-                        <p class="bantuan">Diskon ramai 5% otomatis bila subtotal mencapai Rp100.000. Maksimal 10 PC per pesanan.</p>
-                    </form>
-                    <aside class="nota" aria-live="polite" aria-label="Nota estimasi biaya">
-                        <h3>Nota hitung</h3>
-                        <ul class="nota__baris" id="baris-hitung">
-                            <li><span>Pilih durasi untuk mencetak nota.</span></li>
-                        </ul>
-                        <p class="nota__total"><span>Jumlah</span> <strong id="total-hitung">Rp0</strong></p>
-                        <a class="tombol tombol--isi tombol--penuh" id="wa-hitung" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Kirim ke operator</a>
-                        <p class="nota__catatan">Estimasi belum termasuk makanan dan cetak dokumen.</p>
-                    </aside>
+                <div>
+                    <h3>Jam buka</h3>
+                    <p>Buka 24 jam setiap hari. Operator selalu ada di meja depan.</p>
                 </div>
-            </div>
-        </section>
-
-        <section class="bagian bagian--garis" id="foto">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Ruang Reguler dan VIP</h2>
-                    <p>Tiga bidikan ruang yang dipakai sehari-hari. Klik untuk memperbesar atau memutar video suasana.</p>
-                </div>
-                <div class="foto-deret">
-                    <figure class="foto foto--lebar">
-                        <button type="button" data-video="scr/videos/warnet.mp4" data-ket="Video suasana Warnet 100T" aria-label="Putar video suasana warnet">
-                            <img src="scr/img/bisnis-warnet.jpg" width="900" height="563" loading="lazy" decoding="async" alt="Pengunjung bermain game di ruang warnet yang ramai">
-                            <span class="foto__putar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10-6.5z"/></svg></span>
-                        </button>
-                        <figcaption>Video · suasana · 0:09</figcaption>
-                    </figure>
-                    <figure class="foto">
-                        <button type="button" data-foto="scr/img/warnet-r-1.jpg" data-ket="Ruang Reguler: monitor 60 Hz, kursi hitam, wallpaper ASUS Aura" aria-label="Perbesar foto ruang Reguler">
-                            <img src="scr/img/warnet-r-1.jpg" width="1034" height="775" loading="lazy" decoding="async" alt="Deretan PC ruang Reguler dengan kursi hitam dan lampu wallpaper ASUS Aura">
-                        </button>
-                        <figcaption>Reguler · 20 PC</figcaption>
-                    </figure>
-                    <figure class="foto">
-                        <button type="button" data-foto="scr/img/war2.jpg" data-ket="Ruang VIP: monitor 144 Hz, pencahayaan RGB, kursi gaming" aria-label="Perbesar foto ruang VIP">
-                            <img src="scr/img/war2.jpg" width="2500" height="1406" loading="lazy" decoding="async" alt="Ruang VIP dengan PC bercahaya RGB dan kursi gaming">
-                        </button>
-                        <figcaption>VIP · 10 PC</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <section class="bagian" id="kunjungi">
-            <div class="wrap">
-                <div class="bagian__kepala">
-                    <h2>Datang atau pesan dulu</h2>
-                    <p>Tidak perlu reservasi untuk pemakaian singkat. Untuk rombongan atau turnamen, hubungi operator lebih dulu supaya meja disiapkan.</p>
-                </div>
-                <div class="kunjungan">
-                    <article>
-                        <span class="mono">Alamat</span>
-                        <p>Jl. Merdeka No. 100, Bandung. Sebelah minimarket, parkir motor di depan.</p>
-                    </article>
-                    <article>
-                        <span class="mono">Jam</span>
-                        <p>Buka 24 jam, setiap hari. Operator selalu di meja depan.</p>
-                    </article>
-                    <article>
-                        <span class="mono">Kontak</span>
-                        <p><a href="tel:+6281200001000">0812-0000-1000</a> · <a href="https://wa.me/6281200001000" target="_blank" rel="noopener">WhatsApp</a><br>halo@warnet100t.id</p>
-                    </article>
+                <div>
+                    <h3>Kontak</h3>
+                    <p>Telepon/WA: <a href="tel:+6281200001000">0812-0000-1000</a><br>Email: halo@warnet100t.id</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="kaki">
+    <footer>
         <div class="wrap">
-            <div class="kaki__isi">
-                <div>
-                    <p class="mono">Warnet 100T</p>
-                    <p>Warnet 24 jam untuk PC Reguler dan VIP. Operator selalu di meja depan.</p>
-                </div>
-                <div>
-                    <h2>Navigasi</h2>
-                    <ul>
-                        <li><a href="index.html">Beranda</a></li>
-                        <li><a href="fasilitas.html">Fasilitas</a></li>
-                        <li><a href="pendaftaran.html">Daftar member</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Layanan</h2>
-                    <ul>
-                        <li><a href="index.html#tarif">Tarif</a></li>
-                        <li><a href="index.html#hitung">Hitung biaya</a></li>
-                        <li><a href="fasilitas.html#ketersediaan">Ketersediaan PC</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2>Kontak</h2>
-                    <ul>
-                        <li>Jl. Merdeka No. 100, Bandung</li>
-                        <li><a href="tel:+6281200001000">0812-0000-1000</a></li>
-                        <li><a href="https://wa.me/6281200001000" target="_blank" rel="noopener">WhatsApp</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="kaki__seri">
-                <span class="mono">&copy; <span data-tahun>2026</span> Warnet 100T</span>
-            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="fasilitas.html">Fasilitas</a></li>
+                <li><a href="pendaftaran.html">Daftar member</a></li>
+            </ul>
+            <p>&copy; 2026 Warnet 100T</p>
         </div>
     </footer>
 
-    <audio id="bgm" src="scr/audio/cyber-zone.mp3" loop preload="none"></audio>
+    <div class="pesan" id="pesan"></div>
 
-    <div class="tirai" id="tirai" role="dialog" aria-modal="true" aria-label="Pratinjau foto atau video" hidden>
-        <button class="tirai__latar" type="button" data-tirai-close aria-label="Tutup pratinjau"></button>
-        <div class="tirai__panel">
-            <button class="tombol-ikon tirai__tutup" type="button" data-tirai-close aria-label="Tutup pratinjau">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-            </button>
-            <div id="tirai-isi"></div>
-            <p id="tirai-ket"></p>
-            <div class="tirai__nav">
-                <button class="tombol tombol--kecil" type="button" data-tirai-mundur>‹ Sebelumnya</button>
-                <button class="tombol tombol--kecil" type="button" data-tirai-maju>Berikutnya ›</button>
-            </div>
-        </div>
-    </div>
-
-    <div class="pesan" id="pesan" role="status" aria-live="polite" data-jenis="ok"></div>
-
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -28,15 +28,15 @@ Pengunjung memakai ponsel dengan koneksi seadanya; operator warnet melayani di m
 
 ## Capabilities and Constraints
 
-Terkonfirmasi ada di kode atau diminta pengguna: kalkulator biaya dari daftar paket; formulir pendaftaran dengan validasi, kartu member, dan riwayat di localStorage; tautan konfirmasi WhatsApp; galeri foto, pemutar video, musik latar opsional; tema terang/gelap. Harga paket adalah harga total durasinya per PC (3 jam Rp12.000 berarti Rp12.000 per PC, bukan tarif per jam dikali jam) dan tidak ada pajak atau biaya tambahan di kalkulator maupun formulir; satu-satunya pengurang adalah diskon member 10% dan diskon ramai 5% di atas Rp100.000. Tidak ada: pembayaran, akun, ketersediaan PC yang benar-benar real-time (papan saat ini simulasi), CMS.
+Terkonfirmasi ada di kode atau diminta pengguna: kalkulator biaya dari daftar paket; formulir pendaftaran dengan validasi, nomor member, dan riwayat di localStorage; tautan konfirmasi WhatsApp; galeri foto dan pemutar video. Harga paket adalah harga total durasinya per PC (3 jam Rp12.000 berarti Rp12.000 per PC, bukan tarif per jam dikali jam) dan tidak ada pajak atau biaya tambahan di kalkulator maupun formulir; satu-satunya pengurang adalah diskon member 10% dan diskon ramai 5% di atas Rp100.000. Tidak ada: pembayaran, akun, ketersediaan PC yang benar-benar real-time (angka sisa PC adalah simulasi), CMS. Atas permintaan pengguna (1 Desember 2026) antarmuka dibuat datar dan sederhana — tanpa font kustom, animasi, mode gelap, atau efek visual — supaya terbaca seperti pekerjaan HTML/CSS/JS dasar, dan permintaan itu menggantikan arah visual sebelumnya.
 
 ## Brand Commitments
 
-Nama "Warnet 100T" dan aset milik proyek: `scr/img/war2.jpg`, `scr/img/warnet-r-1.jpg`, `scr/img/bisnis-warnet.jpg`, `scr/videos/warnet.mp4`, `scr/audio/cyber-zone.mp3`. Tidak ada komitmen visual lain yang mengikat: tampilan gelap-teal saat ini dibuat di sesi kerja ini, bukan warisan merek, dan menjadi anti-referensi untuk perancangan ulang.
+Nama "Warnet 100T" dan aset milik proyek: `scr/img/war2.jpg`, `scr/img/warnet-r-1.jpg`, `scr/img/bisnis-warnet.jpg`, `scr/videos/warnet.mp4`. Tidak ada komitmen visual yang mengikat: tampilan sebelumnya dibuat di sesi kerja ini, dan atas permintaan pengguna diganti dengan tampilan dasar.
 
 ## Evidence on Hand
 
-Nyata dan boleh dipakai: tiga foto ruang, satu video suasana, satu trek audio. **Tidak ada** bukti untuk: harga, alamat, nomor telepon, tahun berdiri, jumlah pelanggan, penilaian/rating, testimoni, atau jumlah PC. Pengguna mengonfirmasi seluruh data angka dan kontak di situs adalah placeholder ("semua placeholder"), jadi tidak boleh ditampilkan sebagai fakta.
+Nyata dan boleh dipakai: tiga foto ruang dan satu video suasana. **Tidak ada** bukti untuk: harga, alamat, nomor telepon, tahun berdiri, jumlah pelanggan, penilaian/rating, testimoni, atau jumlah PC. Pengguna mengonfirmasi seluruh data angka dan kontak di situs adalah placeholder ("semua placeholder"), jadi tidak boleh ditampilkan sebagai fakta.
 
 ## Product Principles
 
