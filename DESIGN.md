@@ -97,7 +97,7 @@ Hitam-putih dengan satu aksen biru; tidak ada warna dekoratif.
 
 ## Layout
 
-Satu kolom dengan `.wrap` selebar maksimum 960px dan padding 20px. Setiap bagian dipisahkan garis atas 1px. Dua tata letak tambahan hanya memakai CSS Grid sederhana: `.dua-kolom` (2fr 1fr) untuk formulir dan info, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px semuanya menjadi satu kolom.
+Satu kolom dengan `.wrap` selebar maksimum 960px dan padding 20px. Bagian pertama di beranda memakai `.hero`: dua kolom (teks dan satu foto ruang) dengan daftar fakta singkat di bawah tombol. Setiap bagian dipisahkan garis atas 1px. Dua tata letak tambahan hanya memakai CSS Grid sederhana: `.dua-kolom` (2fr 1fr) untuk formulir dan info, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px semuanya menjadi satu kolom, termasuk hero.
 
 ## Elevation & Depth
 

@@ -94,6 +94,35 @@ main section:first-child {
     padding-top: 28px;
 }
 
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+}
+
+.fakta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    color: #555555;
+    font-size: 0.95rem;
+}
+
+.fakta li {
+    margin: 0;
+}
+
 .hero p {
     max-width: 60ch;
 }
@@ -303,7 +332,8 @@ footer ul {
 @media (max-width: 720px) {
     .dua-kolom,
     .tiga-kolom,
-    .galeri {
+    .galeri,
+    .hero {
         grid-template-columns: 1fr;
     }
 }
