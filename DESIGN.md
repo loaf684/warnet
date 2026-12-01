@@ -97,7 +97,7 @@ Hitam-putih dengan satu aksen biru; tidak ada warna dekoratif.
 
 ## Layout
 
-Satu kolom dengan `.wrap` selebar maksimum 960px dan padding 20px. Bagian pertama di beranda memakai `.hero`: dua kolom (teks dan satu foto ruang) dengan daftar fakta singkat di bawah tombol. Setiap bagian dipisahkan garis atas 1px. Dua tata letak tambahan hanya memakai CSS Grid sederhana: `.dua-kolom` (2fr 1fr) untuk formulir dan info, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px semuanya menjadi satu kolom, termasuk hero.
+Situs satu halaman (`index.html`) dengan kontainer `.wrap` selebar maksimum 960px dan padding 20px. Bagian pertama adalah `.hero` setinggi satu layar (`min-height: calc(100vh - 61px)`): isi `.hero-isi` berupa dua kolom — teks, tombol, dan daftar fakta di kiri, satu foto ruang di kanan — yang berada di tengah secara vertikal. Setelah digulir, bagian berikutnya muncul berurutan (tarif, kalkulator, fasilitas, pendaftaran, kontak) dan masing-masing dipisahkan garis atas 1px. Tautan menu memakai `#tarif`, `#fasilitas`, `#daftar`, dan `#kontak`; `scroll-behavior: smooth` membuat perpindahannya bergulir. Tata letak grid sederhana dipakai seperlunya: `.dua-kolom` (2fr 1fr) untuk formulir dan info samping, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px semuanya menjadi satu kolom dan hero kembali setinggi isinya.
 
 ## Elevation & Depth
 

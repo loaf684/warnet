@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     background: #ffffff;
@@ -89,21 +93,31 @@ main section {
     border-top: 1px solid #eeeeee;
 }
 
-main section:first-child {
+#tarif {
     border-top: 0;
-    padding-top: 28px;
 }
 
+/* Hero penuh layar */
 .hero {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 61px);
+    padding: 40px 0;
+    border-top: 0;
+}
+
+.hero-isi {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
     gap: 24px;
     align-items: center;
+    width: 100%;
 }
 
 .hero img {
     width: 100%;
-    height: auto;
+    max-height: 60vh;
+    object-fit: cover;
     border: 1px solid #dddddd;
     border-radius: 4px;
 }
@@ -333,7 +347,12 @@ footer ul {
     .dua-kolom,
     .tiga-kolom,
     .galeri,
-    .hero {
+    .hero-isi {
         grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: calc(100vh - 61px);
+        padding: 24px 0;
     }
 }

@@ -220,7 +220,7 @@ function pasangFormulir() {
         $("total-form").textContent = rupiah(hitungBiaya(PRICE[nilai[0]][nilai[1]], jumlah, false).total);
     }
 
-    /* Isi otomatis dari tautan seperti pendaftaran.html?paket=vip&jam=3&pc=2 */
+    /* Isi otomatis dari tautan seperti index.html?paket=vip&jam=3&pc=2#daftar */
     var params = new URLSearchParams(window.location.search);
     if (params.get("paket") && params.get("jam") && PRICE[params.get("paket")]) {
         select.value = params.get("paket") + "|" + params.get("jam");
@@ -338,8 +338,26 @@ function pasangFormulir() {
     tampilkanRiwayat();
 }
 
+/* Tautan "Pilih" di tabel tarif mengisi formulir pendaftaran */
+function pasangTombolPilih() {
+    var tombol = document.querySelectorAll("a[data-pilih]");
+    for (var i = 0; i < tombol.length; i++) {
+        tombol[i].addEventListener("click", function () {
+            var select = $("paket");
+            var form = $("form-member");
+            if (select) {
+                select.value = this.getAttribute("data-pilih");
+            }
+            if (form) {
+                form.dispatchEvent(new Event("input", { bubbles: true }));
+            }
+        });
+    }
+}
+
 document.addEventListener("DOMContentLoaded", function () {
     pasangKalkulator();
     pasangKetersediaan();
     pasangFormulir();
+    pasangTombolPilih();
 });

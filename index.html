@@ -3,160 +3,311 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Warnet 100T — Tarif dan Fasilitas</title>
-    <meta name="description" content="Warnet 100T: 20 PC Reguler dan 10 PC VIP, buka 24 jam, tarif per jam, bisa pesan lewat WhatsApp atau daftar member.">
+    <title>Warnet 100T — Tarif, Fasilitas, dan Pendaftaran</title>
+    <meta name="description" content="Warnet 100T: 20 PC Reguler dan 10 PC VIP, buka 24 jam, tarif per jam, ketersediaan PC, dan formulir pendaftaran member.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <div class="wrap">
-            <a class="brand" href="index.html">Warnet 100T</a>
+            <a class="brand" href="#atas">Warnet 100T</a>
             <nav>
                 <ul>
-                    <li><a class="active" href="index.html">Beranda</a></li>
-                    <li><a href="fasilitas.html">Fasilitas</a></li>
-                    <li><a href="pendaftaran.html">Daftar Member</a></li>
+                    <li><a href="#tarif">Tarif</a></li>
+                    <li><a href="#fasilitas">Fasilitas</a></li>
+                    <li><a href="#daftar">Daftar Member</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main class="wrap">
-        <section class="hero">
-            <div>
-                <h1>Warnet 100T</h1>
-                <p>Warnet di Jl. Merdeka No. 100, buka 24 jam. Ada 20 PC Reguler dan 10 PC VIP dengan internet 100 Mbps, ruang ber-AC, dan layanan kantin.</p>
-                <p>
-                    <a class="tombol" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Pesan meja via WhatsApp</a>
-                    <a class="tombol polos" href="pendaftaran.html">Daftar member</a>
-                </p>
-                <ul class="fakta">
-                    <li>30 PC siap pakai</li>
-                    <li>Internet 100 Mbps</li>
-                    <li>Buka 24 jam</li>
+    <main>
+        <!-- Hero penuh layar -->
+        <section class="hero" id="atas">
+            <div class="wrap hero-isi">
+                <div>
+                    <h1>Warnet 100T</h1>
+                    <p>Warnet di Jl. Merdeka No. 100, buka 24 jam. Ada 20 PC Reguler dan 10 PC VIP dengan internet 100 Mbps, ruang ber-AC, dan layanan kantin.</p>
+                    <p>
+                        <a class="tombol" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Pesan meja via WhatsApp</a>
+                        <a class="tombol polos" href="#daftar">Daftar member</a>
+                    </p>
+                    <ul class="fakta">
+                        <li>30 PC siap pakai</li>
+                        <li>Internet 100 Mbps</li>
+                        <li>Buka 24 jam</li>
+                    </ul>
+                </div>
+                <img src="scr/img/war2.jpg" alt="Ruang VIP Warnet 100T dengan PC dan kursi gaming">
+            </div>
+        </section>
+
+        <div class="wrap">
+            <!-- Tarif -->
+            <section id="tarif">
+                <h2>Tarif</h2>
+                <p>Harga per PC, sudah termasuk headset, keyboard, dan mouse. Member dapat potongan 10%, dan transaksi di atas Rp100.000 dapat tambahan 5%.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kelas</th>
+                            <th>Paket</th>
+                            <th>Tarif</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-paket data-kelas="reguler" data-jam="1" data-harga="5000">
+                            <td>Reguler</td>
+                            <td>1 jam — Core i3, RAM 8 GB, monitor 60 Hz</td>
+                            <td class="angka">Rp5.000</td>
+                            <td><a href="#daftar" data-pilih="reguler|1">Pilih</a></td>
+                        </tr>
+                        <tr data-paket data-kelas="reguler" data-jam="3" data-harga="12000">
+                            <td>Reguler</td>
+                            <td>3 jam — hemat Rp3.000, bonus air mineral</td>
+                            <td class="angka">Rp12.000</td>
+                            <td><a href="#daftar" data-pilih="reguler|3">Pilih</a></td>
+                        </tr>
+                        <tr data-paket data-kelas="reguler" data-jam="6" data-harga="20000">
+                            <td>Reguler</td>
+                            <td>6 jam — hemat Rp10.000, gratis cetak 2 lembar</td>
+                            <td class="angka">Rp20.000</td>
+                            <td><a href="#daftar" data-pilih="reguler|6">Pilih</a></td>
+                        </tr>
+                        <tr data-paket data-kelas="vip" data-jam="1" data-harga="8000">
+                            <td>VIP</td>
+                            <td>1 jam — Core i5, RAM 16 GB, GTX 1660, 144 Hz</td>
+                            <td class="angka">Rp8.000</td>
+                            <td><a href="#daftar" data-pilih="vip|1">Pilih</a></td>
+                        </tr>
+                        <tr data-paket data-kelas="vip" data-jam="3" data-harga="20000">
+                            <td>VIP</td>
+                            <td>3 jam — kursi reclining, gratis 1 kopi atau teh</td>
+                            <td class="angka">Rp20.000</td>
+                            <td><a href="#daftar" data-pilih="vip|3">Pilih</a></td>
+                        </tr>
+                        <tr data-paket data-kelas="vip" data-jam="6" data-harga="35000">
+                            <td>VIP</td>
+                            <td>6 jam — hemat Rp13.000, gratis 1 mie instan</td>
+                            <td class="angka">Rp35.000</td>
+                            <td><a href="#daftar" data-pilih="vip|6">Pilih</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Kalkulator -->
+            <section id="kalkulator">
+                <h2>Kalkulator biaya</h2>
+                <form id="form-hitung">
+                    <label for="durasi">Durasi dan kelas
+                        <select id="durasi" name="durasi">
+                            <option value="">Pilih durasi</option>
+                        </select>
+                    </label>
+                    <label for="jumlah">Jumlah PC
+                        <input id="jumlah" name="jumlah" type="number" min="1" max="10" value="1">
+                    </label>
+                    <label class="cek"><input type="checkbox" name="member" id="member"> Saya member (potongan 10%)</label>
+                    <button type="submit">Hitung</button>
+                </form>
+
+                <div class="hasil" id="hasil" style="margin-top:16px">
+                    <p class="ket">Pilih durasi dan jumlah PC, lalu tekan Hitung.</p>
+                </div>
+            </section>
+
+            <!-- Fasilitas -->
+            <section id="fasilitas">
+                <h2>Fasilitas</h2>
+                <p>Dua kelas PC, satu ruang ber-AC, dan 30 unit yang dirawat rutin.</p>
+
+                <h3>Spesifikasi PC</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Bagian</th>
+                            <th>Reguler</th>
+                            <th>VIP</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Prosesor</td><td>Intel Core i3 / setara</td><td>Intel Core i5 / setara</td></tr>
+                        <tr><td>Memori</td><td>RAM 8 GB</td><td>RAM 16 GB</td></tr>
+                        <tr><td>Kartu grafis</td><td>Terintegrasi Intel UHD</td><td>GTX 1660, 6 GB</td></tr>
+                        <tr><td>Monitor</td><td>21,5 inci, 60 Hz</td><td>24 inci, 144 Hz</td></tr>
+                        <tr><td>Penyimpanan</td><td>SSD 240 GB</td><td>SSD NVMe 512 GB</td></tr>
+                        <tr><td>Jumlah unit</td><td>20 PC</td><td>10 PC</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Yang tersedia</h3>
+                <ul class="daftar-bersih">
+                    <li>30 PC siap pakai, diuji setiap pagi sebelum buka.</li>
+                    <li>Keyboard mekanikal, mouse 6400 DPI, dan mousepad lebar di setiap meja.</li>
+                    <li>Headset yang dibersihkan setelah dipakai.</li>
+                    <li>Internet 100 Mbps serat optik, dengan penyedia cadangan.</li>
+                    <li>WiFi gratis untuk pengunjung yang membawa laptop atau ponsel.</li>
+                    <li>Ruang utama bebas asap rokok, ada area merokok di teras belakang.</li>
+                    <li>Empat unit AC inverter dan exhaust fan.</li>
+                    <li>Kursi sandaran tinggi; unit VIP memakai kursi reclining.</li>
+                    <li>Stop kontak untuk mengisi ponsel dan loker berbayar dekat kasir.</li>
+                    <li>Kantin 24 jam: mie instan, nasi goreng, kopi, dan camilan.</li>
+                    <li>Layanan print, scan, fotokopi, dan laminating A4.</li>
+                    <li>Operator standby untuk bantuan instal game atau ganti perangkat.</li>
                 </ul>
-            </div>
-            <img src="scr/img/war2.jpg" alt="Ruang VIP Warnet 100T dengan PC dan kursi gaming">
-        </section>
 
-        <section id="tarif">
-            <h2>Tarif</h2>
-            <p>Harga per PC, sudah termasuk headset, keyboard, dan mouse. Member dapat potongan 10%, dan transaksi di atas Rp100.000 dapat tambahan 5%.</p>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Kelas</th>
-                        <th>Paket</th>
-                        <th>Tarif</th>
-                        <th>Aksi</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr data-paket data-kelas="reguler" data-jam="1" data-harga="5000">
-                        <td>Reguler</td>
-                        <td>1 jam — Core i3, RAM 8 GB, monitor 60 Hz</td>
-                        <td class="angka">Rp5.000</td>
-                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=1&amp;pc=1">Pilih</a></td>
-                    </tr>
-                    <tr data-paket data-kelas="reguler" data-jam="3" data-harga="12000">
-                        <td>Reguler</td>
-                        <td>3 jam — hemat Rp3.000, bonus air mineral</td>
-                        <td class="angka">Rp12.000</td>
-                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=3&amp;pc=1">Pilih</a></td>
-                    </tr>
-                    <tr data-paket data-kelas="reguler" data-jam="6" data-harga="20000">
-                        <td>Reguler</td>
-                        <td>6 jam — hemat Rp10.000, gratis cetak 2 lembar</td>
-                        <td class="angka">Rp20.000</td>
-                        <td><a href="pendaftaran.html?paket=reguler&amp;jam=6&amp;pc=1">Pilih</a></td>
-                    </tr>
-                    <tr data-paket data-kelas="vip" data-jam="1" data-harga="8000">
-                        <td>VIP</td>
-                        <td>1 jam — Core i5, RAM 16 GB, GTX 1660, 144 Hz</td>
-                        <td class="angka">Rp8.000</td>
-                        <td><a href="pendaftaran.html?paket=vip&amp;jam=1&amp;pc=1">Pilih</a></td>
-                    </tr>
-                    <tr data-paket data-kelas="vip" data-jam="3" data-harga="20000">
-                        <td>VIP</td>
-                        <td>3 jam — kursi reclining, gratis 1 kopi atau teh</td>
-                        <td class="angka">Rp20.000</td>
-                        <td><a href="pendaftaran.html?paket=vip&amp;jam=3&amp;pc=1">Pilih</a></td>
-                    </tr>
-                    <tr data-paket data-kelas="vip" data-jam="6" data-harga="35000">
-                        <td>VIP</td>
-                        <td>6 jam — hemat Rp13.000, gratis 1 mie instan</td>
-                        <td class="angka">Rp35.000</td>
-                        <td><a href="pendaftaran.html?paket=vip&amp;jam=6&amp;pc=1">Pilih</a></td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                <h3>PC kosong sekarang</h3>
+                <p id="sisa-reguler">Reguler: 9 dari 20 PC kosong.</p>
+                <p id="sisa-vip">VIP: 4 dari 10 PC kosong.</p>
+                <button type="button" id="segar">Perbarui</button>
+                <p class="ket" style="margin-top:12px">Angka ini simulasi, bukan data kasir.</p>
 
-        <section id="kalkulator">
-            <h2>Kalkulator biaya</h2>
-            <form id="form-hitung">
-                <label for="durasi">Durasi dan kelas
-                    <select id="durasi" name="durasi">
-                        <option value="">Pilih durasi</option>
-                    </select>
-                </label>
-                <label for="jumlah">Jumlah PC
-                    <input id="jumlah" name="jumlah" type="number" min="1" max="10" value="1">
-                </label>
-                <label class="cek"><input type="checkbox" name="member" id="member"> Saya member (potongan 10%)</label>
-                <button type="submit">Hitung</button>
-            </form>
-
-            <div class="hasil" id="hasil" style="margin-top:16px">
-                <p class="ket">Pilih durasi dan jumlah PC, lalu tekan Hitung.</p>
-            </div>
-        </section>
-
-        <section id="ruang">
-            <h2>Foto ruang</h2>
-            <div class="galeri">
-                <figure>
-                    <img src="scr/img/warnet-r-1.jpg" alt="Deretan PC ruang Reguler dengan kursi hitam">
-                    <figcaption class="ket">Ruang Reguler — 20 PC</figcaption>
-                </figure>
-                <figure>
-                    <img src="scr/img/war2.jpg" alt="Ruang VIP dengan PC bercahaya RGB">
-                    <figcaption class="ket">Ruang VIP — 10 PC</figcaption>
-                </figure>
-                <figure>
-                    <img src="scr/img/bisnis-warnet.jpg" alt="Pengunjung bermain game di warnet">
-                    <figcaption class="ket">Suasana warnet</figcaption>
-                </figure>
-            </div>
-            <h3 style="margin-top:20px">Video suasana</h3>
-            <video class="video" src="scr/videos/warnet.mp4" controls preload="metadata"></video>
-        </section>
-
-        <section id="kunjungi">
-            <h2>Kunjungi kami</h2>
-            <div class="tiga-kolom">
-                <div>
-                    <h3>Alamat</h3>
-                    <p>Jl. Merdeka No. 100, Bandung. Sebelah minimarket, parkir motor di depan.</p>
+                <h3 style="margin-top:20px">Foto ruang</h3>
+                <div class="galeri">
+                    <figure>
+                        <img src="scr/img/warnet-r-1.jpg" alt="Deretan PC ruang Reguler dengan kursi hitam">
+                        <figcaption class="ket">Ruang Reguler — 20 PC</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="scr/img/war2.jpg" alt="Ruang VIP dengan PC bercahaya RGB">
+                        <figcaption class="ket">Ruang VIP — 10 PC</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="scr/img/bisnis-warnet.jpg" alt="Pengunjung bermain game di warnet">
+                        <figcaption class="ket">Suasana warnet</figcaption>
+                    </figure>
                 </div>
-                <div>
-                    <h3>Jam buka</h3>
-                    <p>Buka 24 jam setiap hari. Operator selalu ada di meja depan.</p>
+
+                <h3 style="margin-top:20px">Video suasana</h3>
+                <video class="video" src="scr/videos/warnet.mp4" controls preload="metadata"></video>
+
+                <h3 style="margin-top:20px">Aturan pemakaian</h3>
+                <ul class="daftar-bersih">
+                    <li>Waktu dihitung sejak PC dinyalakan di meja Anda.</li>
+                    <li>Perpanjangan waktu dilakukan lewat operator sebelum waktu habis.</li>
+                    <li>Dilarang membuka situs terlarang, menyebar malware, atau mengubah setelan sistem.</li>
+                    <li>Simpan pekerjaan di flashdisk atau cloud; data lokal dibersihkan setiap malam.</li>
+                    <li>Anak di bawah 12 tahun didampingi orang tua.</li>
+                    <li>Barang bawaan bukan tanggung jawab pengelola; gunakan loker yang tersedia.</li>
+                </ul>
+            </section>
+
+            <!-- Pendaftaran -->
+            <section id="daftar">
+                <h2>Daftar member</h2>
+                <p>Isi data dan pilih paket. Setelah dikirim, nomor member muncul di halaman ini dan bisa ditunjukkan di kasir.</p>
+
+                <div class="dua-kolom">
+                    <form id="form-member" novalidate>
+                        <label for="nama">Nama lengkap *
+                            <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Budi Santoso">
+                            <span class="error" id="error-nama"></span>
+                        </label>
+
+                        <label for="hp">Nomor HP / WhatsApp *
+                            <input id="hp" name="hp" type="tel" autocomplete="tel" placeholder="081234567890">
+                            <span class="error" id="error-hp"></span>
+                        </label>
+
+                        <label for="email">Email (opsional)
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@email.com">
+                            <span class="error" id="error-email"></span>
+                        </label>
+
+                        <label for="paket">Paket *
+                            <select id="paket" name="paket">
+                                <option value="">Pilih paket</option>
+                            </select>
+                            <span class="error" id="error-paket"></span>
+                        </label>
+
+                        <label for="pc">Jumlah PC *
+                            <input id="pc" name="pc" type="number" min="1" max="10" value="1">
+                            <span class="error" id="error-pc"></span>
+                        </label>
+
+                        <label for="catatan">Catatan (opsional)
+                            <input id="catatan" name="catatan" type="text" placeholder="Meja dekat jendela, datang 19.00">
+                        </label>
+
+                        <label class="cek">
+                            <input type="checkbox" id="setuju" name="setuju">
+                            <span>Saya menyetujui aturan pemakaian dan tarif di situs ini. *</span>
+                        </label>
+                        <span class="error" id="error-setuju"></span>
+
+                        <p class="baris-total"><span>Total</span> <span id="total-form">Rp0</span></p>
+
+                        <button type="submit">Kirim pendaftaran</button>
+                        <a class="tombol polos" id="form-wa" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a>
+                    </form>
+
+                    <aside>
+                        <h3>Cara daftar</h3>
+                        <ol class="daftar-bersih">
+                            <li>Isi nama dan nomor WhatsApp yang aktif.</li>
+                            <li>Pilih paket dan jumlah PC.</li>
+                            <li>Kirim pendaftaran, lalu konfirmasi ke operator lewat WhatsApp.</li>
+                        </ol>
+                        <h3>Keuntungan member</h3>
+                        <ul class="daftar-bersih">
+                            <li>Potongan 10% setiap pemakaian.</li>
+                            <li>Prioritas meja favorit saat ramai.</li>
+                            <li>Gratis cetak 2 lembar per hari.</li>
+                        </ul>
+                    </aside>
                 </div>
-                <div>
-                    <h3>Kontak</h3>
-                    <p>Telepon/WA: <a href="tel:+6281200001000">0812-0000-1000</a><br>Email: halo@warnet100t.id</p>
+
+                <div class="hasil" id="kartu-member" style="margin-top:20px" hidden>
+                    <h3>Nomor member Anda</h3>
+                    <p>Simpan nomor ini dan tunjukkan di kasir.</p>
+                    <ul>
+                        <li><span>Nama</span> <span id="km-nama">-</span></li>
+                        <li><span>Nomor member</span> <span id="km-nomor">-</span></li>
+                        <li><span>Paket</span> <span id="km-paket">-</span></li>
+                        <li><span>Jumlah PC</span> <span id="km-pc">-</span></li>
+                        <li><span>Total</span> <span id="km-total">-</span></li>
+                        <li><span>Waktu daftar</span> <span id="km-waktu">-</span></li>
+                    </ul>
                 </div>
-            </div>
-        </section>
+
+                <h3 style="margin-top:20px">Pendaftaran tersimpan</h3>
+                <ul class="daftar-bersih" id="riwayat">
+                    <li>Belum ada pendaftaran.</li>
+                </ul>
+                <p><button type="button" id="hapus-riwayat">Hapus riwayat</button></p>
+            </section>
+
+            <!-- Kontak -->
+            <section id="kontak">
+                <h2>Kunjungi kami</h2>
+                <div class="tiga-kolom">
+                    <div>
+                        <h3>Alamat</h3>
+                        <p>Jl. Merdeka No. 100, Bandung. Sebelah minimarket, parkir motor di depan.</p>
+                    </div>
+                    <div>
+                        <h3>Jam buka</h3>
+                        <p>Buka 24 jam setiap hari. Operator selalu ada di meja depan.</p>
+                    </div>
+                    <div>
+                        <h3>Kontak</h3>
+                        <p>Telepon/WA: <a href="tel:+6281200001000">0812-0000-1000</a><br>Email: halo@warnet100t.id</p>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer>
         <div class="wrap">
             <ul>
-                <li><a href="index.html">Beranda</a></li>
-                <li><a href="fasilitas.html">Fasilitas</a></li>
-                <li><a href="pendaftaran.html">Daftar member</a></li>
+                <li><a href="#tarif">Tarif</a></li>
+                <li><a href="#fasilitas">Fasilitas</a></li>
+                <li><a href="#daftar">Daftar member</a></li>
+                <li><a href="#kontak">Kontak</a></li>
             </ul>
             <p>&copy; 2026 Warnet 100T</p>
         </div>
