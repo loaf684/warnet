@@ -5,13 +5,14 @@
 }
 
 html {
+    color-scheme: dark;
     scroll-behavior: smooth;
 }
 
 body {
     margin: 0;
-    background: #f5f7fa;
-    color: #222222;
+    background: #111827;
+    color: #e5e7eb;
     font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.6;
@@ -44,13 +45,13 @@ p {
 }
 
 a {
-    color: #2563eb;
+    color: #60a5fa;
 }
 
 /* Bagian atas */
 header {
-    background: #ffffff;
-    border-bottom: 1px solid #dddddd;
+    background: #1f2937;
+    border-bottom: 1px solid #374151;
 }
 
 header .wrap {
@@ -66,7 +67,7 @@ header .wrap {
 .brand {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #111111;
+    color: #e5e7eb;
     text-decoration: none;
 }
 
@@ -91,7 +92,7 @@ nav a.active {
 /* Isi */
 main section {
     padding: 24px 0;
-    border-top: 1px solid #eeeeee;
+    border-top: 1px solid #374151;
 }
 
 #tarif {
@@ -127,7 +128,7 @@ main section {
     margin: 16px 0 0;
     padding: 0;
     list-style: none;
-    color: #555555;
+    color: #9ca3af;
     font-size: 0.95rem;
 }
 
@@ -151,8 +152,8 @@ main section {
 }
 
 .tombol.polos {
-    background: #ffffff;
-    color: #2563eb;
+    background: #1f2937;
+    color: #60a5fa;
 }
 
 button {
@@ -169,19 +170,19 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin: 12px 0;
-    background: #ffffff;
+    background: #1f2937;
 }
 
 th,
 td {
-    border: 1px solid #dddddd;
+    border: 1px solid #374151;
     padding: 8px 10px;
     text-align: left;
     vertical-align: top;
 }
 
 th {
-    background: #eef2f7;
+    background: #374151;
 }
 
 td.angka {
@@ -200,11 +201,22 @@ select,
 textarea {
     width: 100%;
     padding: 8px;
-    border: 1px solid #cccccc;
+    border: 1px solid #374151;
     border-radius: 4px;
-    background: #ffffff;
-    color: #222222;
+    background: #1f2937;
+    color: #e5e7eb;
     font: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9ca3af;
+}
+
+select option,
+select optgroup {
+    background: #1f2937;
+    color: #e5e7eb;
 }
 
 .cek {
@@ -220,15 +232,15 @@ textarea {
 .error {
     display: block;
     min-height: 1.1em;
-    color: #b00020;
+    color: #f87171;
     font-size: 0.85rem;
 }
 
 .hasil {
-    border: 1px solid #dddddd;
+    border: 1px solid #374151;
     border-radius: 4px;
     padding: 14px;
-    background: #ffffff;
+    background: #1f2937;
 }
 
 .hasil ul {
@@ -242,7 +254,7 @@ textarea {
     justify-content: space-between;
     gap: 12px;
     padding: 4px 0;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid #374151;
 }
 
 .hasil li:last-child {
@@ -289,7 +301,7 @@ video {
     display: block;
     width: 100%;
     height: auto;
-    border: 1px solid #dddddd;
+    border: 1px solid #374151;
     border-radius: 4px;
 }
 
@@ -308,7 +320,7 @@ figure {
 
 .ket {
     font-size: 0.85rem;
-    color: #666666;
+    color: #9ca3af;
 }
 
 /* Bagan halaman (mapping.html) */
@@ -329,13 +341,13 @@ figure {
     bottom: 0;
     width: 1px;
     height: 24px;
-    background: #cccccc;
+    background: #374151;
 }
 
 .bagan-baris {
     display: flex;
     gap: 16px;
-    border-top: 1px solid #cccccc;
+    border-top: 1px solid #374151;
 }
 
 .bagan-kolom {
@@ -352,23 +364,23 @@ figure {
     top: 0;
     width: 1px;
     height: 24px;
-    background: #cccccc;
+    background: #374151;
 }
 
 .kotak {
     display: block;
     margin-bottom: 8px;
     padding: 10px 12px;
-    border: 1px solid #cccccc;
+    border: 1px solid #374151;
     border-radius: 4px;
-    background: #ffffff;
-    color: #222222;
+    background: #1f2937;
+    color: #e5e7eb;
     text-decoration: none;
 }
 
 .kotak:hover {
-    border-color: #2563eb;
-    color: #2563eb;
+    border-color: #60a5fa;
+    color: #60a5fa;
 }
 
 .kotak-utama {
@@ -389,7 +401,7 @@ figure {
 }
 
 .kotak-kosong {
-    color: #777777;
+    color: #9ca3af;
 }
 
 .bagan-kolom-aktif .kotak {
@@ -404,8 +416,8 @@ figure {
     display: none;
     padding: 10px 14px;
     border-radius: 4px;
-    background: #222222;
-    color: #ffffff;
+    background: #e5e7eb;
+    color: #111827;
 }
 
 .pesan.tampil {
@@ -416,10 +428,10 @@ figure {
 footer {
     margin-top: 24px;
     padding: 20px 0;
-    border-top: 1px solid #dddddd;
-    background: #ffffff;
+    border-top: 1px solid #374151;
+    background: #1f2937;
     font-size: 0.9rem;
-    color: #555555;
+    color: #9ca3af;
 }
 
 footer ul {

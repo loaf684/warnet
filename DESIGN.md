@@ -2,14 +2,15 @@
 name: Warnet 100T
 description: Situs warnet sederhana — HTML, CSS, dan JavaScript dasar tanpa framework.
 colors:
-  teks: "#222222"
-  halaman: "#f5f7fa"
-  permukaan: "#ffffff"
-  kepala-tabel: "#eef2f7"
-  garis: "#dddddd"
+  teks: "#e5e7eb"
+  halaman: "#111827"
+  permukaan: "#1f2937"
+  kepala-tabel: "#374151"
+  garis: "#374151"
   aksen: "#2563eb"
   aksen-teks: "#ffffff"
-  galat: "#b00020"
+  tautan: "#60a5fa"
+  galat: "#f87171"
 typography:
   judul:
     fontFamily: "system-ui, -apple-system, Segoe UI, Arial, sans-serif"
@@ -61,28 +62,30 @@ components:
 
 **Creative North Star: "Tugas Kuliah yang Rapi"**
 
-Situs ini sengaja dibuat seperti pekerjaan mata kuliah HTML/CSS/JavaScript: satu berkas CSS datar, tata letak satu kolom dengan lebar maksimum 960px, warna dasar hitam-putih dengan satu warna aksen biru, tanpa font kustom, tanpa animasi, dan tanpa efek (tanpa gradien, bayangan, atau sudut dekoratif). Tujuan permintaan pengguna: terlihat sederhana dan mudah dibaca, bukan seperti hasil template atau alat desain.
+Situs ini sengaja dibuat seperti pekerjaan mata kuliah HTML/CSS/JavaScript: satu berkas CSS datar, tata letak satu kolom dengan lebar maksimum 960px, latar gelap biru-abu dengan teks terang dan satu warna aksen biru, tanpa font kustom, tanpa animasi, dan tanpa efek (tanpa gradien, bayangan, atau sudut dekoratif). Tujuan permintaan pengguna: terlihat sederhana dan mudah dibaca, bukan seperti hasil template atau alat desain.
 
 **Key Characteristics:**
-- Satu warna aksen (#2563eb) dipakai untuk tombol, tautan, dan garis tabel.
+- Tombol memakai #2563eb; tautan dan tombol kedua memakai #60a5fa.
 - Semua jarak memakai angka bulat (8/16/24px); tidak ada nilai clamp atau variabel rumit.
-- Isi halaman dibagi dengan garis 1px `#eeeeee` antar bagian.
+- Isi halaman dibagi dengan garis 1px `#374151` antar bagian.
 - Tidak ada JavaScript untuk tampilan; JS hanya untuk formulir pendaftaran dan tautan "Pilih" pada tabel tarif.
 
 ## Colors
 
-Halaman biru-abu sangat muda dengan bidang putih dan satu aksen biru; tidak ada warna dekoratif.
+Latar gelap biru-abu dengan bidang yang sedikit lebih terang, teks terang, dan satu aksen biru; tidak ada warna dekoratif.
 
 ### Primary
-- **Biru Aksen** (#2563eb): tombol, tautan, dan garis fokus. Tidak dipakai sebagai latar besar.
+- **Biru Tombol** (#2563eb): latar tombol utama dan garis fokus. Tidak dipakai sebagai latar besar.
+- **Biru Tautan** (#60a5fa): tautan, tombol kedua, dan keadaan hover pada bagan (kontras 6,98:1 di latar halaman).
 
 ### Neutral
-- **Teks** (#222222): semua tulisan.
-- **Halaman** (#f5f7fa): latar seluruh halaman.
-- **Permukaan** (#ffffff): tabel, kolom isian, kotak hasil, serta kepala dan kaki halaman.
-- **Kepala Tabel** (#eef2f7): baris judul tabel.
-- **Garis** (#dddddd): bingkai tabel, kolom isian, dan kotak hasil.
-- **Galat** (#b00020): pesan kesalahan pada formulir.
+- **Teks** (#e5e7eb): semua tulisan (14,3:1 di latar halaman).
+- **Halaman** (#111827): latar seluruh halaman.
+- **Permukaan** (#1f2937): tabel, kolom isian, kotak hasil, serta kepala dan kaki halaman.
+- **Kepala Tabel** (#374151): baris judul tabel.
+- **Garis** (#374151): bingkai tabel, kolom isian, kotak hasil, dan garis penghubung bagan.
+- **Teks Redup** (#9ca3af): keterangan kecil, teks footer, dan placeholder (5,8:1 di permukaan).
+- **Galat** (#f87171): pesan kesalahan pada formulir.
 
 ## Typography
 
@@ -95,7 +98,7 @@ Halaman biru-abu sangat muda dengan bidang putih dan satu aksen biru; tidak ada 
 - **Subjudul** (700, 1.3rem): judul tiap bagian.
 - **Sub-subjudul** (700, 1.05rem): judul di dalam kolom.
 - **Isi** (400, 16px): paragraf, tabel, dan label.
-- **Keterangan** (400, 0.85rem, #666666): catatan kecil di bawah gambar atau tabel.
+- **Keterangan** (400, 0.85rem, #9ca3af): catatan kecil di bawah gambar atau tabel.
 
 ## Layout
 
@@ -103,7 +106,7 @@ Situs satu halaman (`index.html`) dengan kontainer `.wrap` selebar maksimum 960p
 
 ## Elevation & Depth
 
-Tidak ada bayangan sama sekali. Pemisahan dibuat dengan garis 1px dan latar `#f8f8f8` pada kepala dan kaki halaman.
+Tidak ada bayangan sama sekali. Pemisahan dibuat dengan garis 1px dan latar `#1f2937` pada kepala dan kaki halaman.
 
 ## Shapes
 
@@ -113,21 +116,21 @@ Sudut membulat 4px hanya pada tombol, kolom isian, gambar, dan kotak hasil. Semu
 
 ### Buttons
 - **Style:** latar biru, teks putih, radius 4px, padding 8px 14px.
-- **Polos:** latar putih, teks biru, bingkai biru (`.tombol.polos`).
+- **Polos:** latar `#1f2937`, teks `#60a5fa`, bingkai `#60a5fa` (`.tombol.polos`).
 
 ### Tabel
-- **Style:** lebar penuh, garis 1px, kepala tabel berlatar `#f2f2f2`, sel padding 8px 10px.
+- **Style:** lebar penuh, garis 1px `#374151`, kepala tabel berlatar `#374151`, sel padding 8px 10px. Latar tabel `#1f2937`.
 - **Angka:** kolom harga memakai `.angka` (rata kanan, tanpa pemotongan baris).
 
 ### Kolom Isian
-- **Style:** lebar penuh, bingkai 1px `#cccccc`, radius 4px, padding 8px.
-- **Galat:** `<span class="error">` di bawah isian, warna `#b00020`, tinggi tetap 1.1em.
+- **Style:** lebar penuh, bingkai 1px `#374151`, latar `#1f2937`, radius 4px, padding 8px.
+- **Galat:** `<span class="error">` di bawah isian, warna `#f87171`, tinggi tetap 1.1em.
 
 ### Kotak Hasil
-- **Style:** bingkai 1px, radius 4px, latar `#fafafa`; daftar rincian dan baris total memakai flex dengan garis pemisah.
+- **Style:** bingkai 1px, radius 4px, latar `#1f2937`; daftar rincian dan baris total memakai flex dengan garis pemisah.
 
 ### Pesan Singkat
-- **Style:** kotak tetap di kiri bawah, latar `#222222`, teks putih; muncul dengan kelas `.tampil` selama 3,5 detik.
+- **Style:** kotak tetap di kiri bawah, latar `#e5e7eb`, teks `#111827`; muncul dengan kelas `.tampil` selama 3,5 detik.
 
 ## Do's and Don'ts
 
@@ -140,6 +143,6 @@ Sudut membulat 4px hanya pada tombol, kolom isian, gambar, dan kotak hasil. Semu
 ### Don't:
 - **Don't** menambah font kustom, animasi, transisi, atau `box-shadow`.
 - **Don't** memakai gradien, `clip-path`, atau efek kilau.
-- **Don't** menambah mode gelap atau pengalih tema.
+- **Don't** menambah pengalih tema; situs memakai satu tema gelap tetap.
 - **Don't** membungkus segalanya dalam kartu-kartu bersarang; pakai bagian dan tabel biasa.
 - **Don't** memperkenalkan CSS custom property, `color-mix`, atau nilai `clamp` untuk tampilan sederhana ini.
