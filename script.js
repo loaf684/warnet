@@ -11,8 +11,10 @@ var PRICE = {
     vip: { 1: 8000, 3: 20000, 6: 35000 }
 };
 
-var WA = "https://wa.me/6281200001000";
-var KEY = "warnet.member";
+/* Access key Web3Forms. Ambil di https://app.web3forms.com/dashboard
+   (Create New Access Key), lalu ganti nilai di bawah ini. */
+var WEB3FORMS_KEY = "GANTI_DENGAN_ACCESS_KEY_ANDA";
+var WEB3FORMS_URL = "https://api.web3forms.com/submit";
 
 function $(id) {
     return document.getElementById(id);
@@ -20,10 +22,6 @@ function $(id) {
 
 function rupiah(angka) {
     return "Rp" + angka.toLocaleString("id-ID");
-}
-
-function waLink(teks) {
-    return WA + "?text=" + encodeURIComponent(teks);
 }
 
 function pesan(teks) {
@@ -78,7 +76,7 @@ function cariHarga(kelas, jam) {
     return 0;
 }
 
-/* Kalkulator biaya di beranda */
+/* Kalkulator biaya */
 function pasangKalkulator() {
     var form = $("form-hitung");
     var select = $("durasi");
@@ -124,72 +122,13 @@ function pasangKalkulator() {
 
         html += "</ul>";
         html += '<p class="baris-total"><span>Total</span><span>' + rupiah(biaya.total) + "</span></p>";
-        html += '<p><a class="tombol" target="_blank" rel="noopener" href="' +
-            waLink("Halo Warnet 100T, saya mau pesan " + KELAS[kelas] + " " + jam + " jam untuk " + jumlah + " PC. Estimasi " + rupiah(biaya.total) + ".") +
-            '">Pesan via WhatsApp</a></p>';
+        html += '<p class="ket">Lanjutkan lewat formulir pendaftaran di bagian bawah halaman.</p>';
 
         hasil.innerHTML = html;
     });
 }
 
-/* Sisa PC di halaman fasilitas (angka simulasi) */
-function pasangKetersediaan() {
-    var tombol = $("segar");
-    if (!tombol) {
-        return;
-    }
-
-    function perbarui() {
-        var reguler = Math.floor(Math.random() * 21);
-        var vip = Math.floor(Math.random() * 11);
-        $("sisa-reguler").textContent = "Reguler: " + reguler + " dari 20 PC kosong.";
-        $("sisa-vip").textContent = "VIP: " + vip + " dari 10 PC kosong.";
-    }
-
-    tombol.addEventListener("click", function () {
-        perbarui();
-        pesan("Sisa PC diperbarui.");
-    });
-}
-
-/* Simpan dan baca riwayat pendaftaran di browser */
-function bacaRiwayat() {
-    try {
-        return JSON.parse(localStorage.getItem(KEY)) || [];
-    } catch (e) {
-        return [];
-    }
-}
-
-function simpanRiwayat(daftar) {
-    try {
-        localStorage.setItem(KEY, JSON.stringify(daftar));
-    } catch (e) {
-        pesan("Browser menolak menyimpan data.");
-    }
-}
-
-function tampilkanRiwayat() {
-    var el = $("riwayat");
-    if (!el) {
-        return;
-    }
-
-    var daftar = bacaRiwayat();
-    if (daftar.length === 0) {
-        el.innerHTML = "<li>Belum ada pendaftaran.</li>";
-        return;
-    }
-
-    var html = "";
-    var mulai = daftar.length - 5 > 0 ? daftar.length - 5 : 0;
-    for (var i = daftar.length - 1; i >= mulai; i--) {
-        html += "<li>" + daftar[i].nama + " — " + KELAS[daftar[i].kelas] + " " + daftar[i].jam + " jam — " + daftar[i].nomor + "</li>";
-    }
-    el.innerHTML = html;
-}
-
-/* Formulir pendaftaran member */
+/* Formulir pendaftaran: validasi, lalu kirim ke email lewat Web3Forms */
 function pasangFormulir() {
     var form = $("form-member");
     if (!form) {
@@ -197,6 +136,14 @@ function pasangFormulir() {
     }
 
     var select = $("paket");
+
+    /* Nilai untuk jalur kirim form biasa (tanpa AJAX) */
+    if ($("access-key")) {
+        $("access-key").value = WEB3FORMS_KEY;
+    }
+    if ($("redirect")) {
+        $("redirect").value = window.location.origin + window.location.pathname + "#daftar";
+    }
 
     for (var kelas in PRICE) {
         var grup = document.createElement("optgroup");
@@ -292,50 +239,76 @@ function pasangFormulir() {
             return;
         }
 
+        if (WEB3FORMS_KEY.indexOf("GANTI_") === 0) {
+            pesan("Formulir belum tersambung: isi access key Web3Forms dulu.");
+            return;
+        }
+
         var nilai = select.value.split("|");
         var jumlah = parseInt($("pc").value, 10);
         var biaya = hitungBiaya(PRICE[nilai[0]][nilai[1]], jumlah, false);
-        var data = {
-            nama: $("nama").value.trim(),
-            hp: $("hp").value.trim(),
-            email: $("email").value.trim(),
-            kelas: nilai[0],
-            jam: parseInt(nilai[1], 10),
-            pc: jumlah,
-            total: biaya.total,
-            nomor: "WR-" + Math.floor(1000 + Math.random() * 9000),
-            waktu: new Date().toLocaleString("id-ID")
-        };
 
-        var daftar = bacaRiwayat();
-        daftar.push(data);
-        simpanRiwayat(daftar.slice(-20));
+        var isian = new FormData();
+        isian.append("access_key", WEB3FORMS_KEY);
+        isian.append("subject", "Pendaftaran member Warnet 100T");
+        isian.append("from_name", "Formulir Warnet 100T");
+        isian.append("nama", $("nama").value.trim());
+        isian.append("nomor_hp", $("hp").value.trim());
+        isian.append("email", $("email").value.trim());
+        isian.append("paket", KELAS[nilai[0]] + " " + nilai[1] + " jam");
+        isian.append("jumlah_pc", String(jumlah));
+        isian.append("catatan", $("catatan").value.trim());
+        isian.append("total", rupiah(biaya.total));
+        isian.append("botcheck", "");
 
-        $("km-nama").textContent = data.nama;
-        $("km-nomor").textContent = data.nomor;
-        $("km-paket").textContent = KELAS[data.kelas] + " " + data.jam + " jam";
-        $("km-pc").textContent = data.pc + " PC";
-        $("km-total").textContent = rupiah(data.total);
-        $("km-waktu").textContent = data.waktu;
-        $("kartu-member").hidden = false;
+        var tombol = form.querySelector("button[type=submit]");
+        tombol.disabled = true;
+        pesan("Mengirim pendaftaran...");
 
-        $("form-wa").href = waLink("Halo Warnet 100T, saya " + data.nama + " (" + data.nomor + ") pesan " +
-            KELAS[data.kelas] + " " + data.jam + " jam untuk " + data.pc + " PC. Estimasi " + rupiah(data.total) + ".");
-
-        form.reset();
-        tampilkanTotal();
-        tampilkanRiwayat();
-        pesan("Pendaftaran terkirim. Nomor member " + data.nomor + ".");
+        fetch(WEB3FORMS_URL, { method: "POST", body: isian })
+            .then(function (respons) { return respons.json(); })
+            .then(function (hasil) {
+                tombol.disabled = false;
+                if (hasil.success) {
+                    $("km-nama").textContent = $("nama").value.trim() || "-";
+                    $("km-paket").textContent = KELAS[nilai[0]] + " " + nilai[1] + " jam";
+                    $("km-pc").textContent = jumlah + " PC";
+                    $("km-total").textContent = rupiah(biaya.total);
+                    $("km-waktu").textContent = new Date().toLocaleString("id-ID");
+                    $("kartu-member").hidden = false;
+                    form.reset();
+                    tampilkanTotal();
+                    pesan("Pendaftaran terkirim ke email operator.");
+                } else {
+                    pesan("Gagal mengirim: " + (hasil.message || "coba lagi."));
+                }
+            })
+            .catch(function () {
+                /* AJAX gagal (jaringan/CORS): kirim lewat form biasa ke Web3Forms. */
+                pesan("Mengirim lewat form biasa...");
+                form.submit();
+            });
     });
+}
 
-    $("hapus-riwayat").addEventListener("click", function () {
-        simpanRiwayat([]);
-        $("kartu-member").hidden = true;
-        tampilkanRiwayat();
-        pesan("Riwayat pendaftaran dihapus.");
+/* Sisa PC di bagian fasilitas (angka simulasi) */
+function pasangKetersediaan() {
+    var tombol = $("segar");
+    if (!tombol) {
+        return;
+    }
+
+    function perbarui() {
+        var reguler = Math.floor(Math.random() * 21);
+        var vip = Math.floor(Math.random() * 11);
+        $("sisa-reguler").textContent = "Reguler: " + reguler + " dari 20 PC kosong.";
+        $("sisa-vip").textContent = "VIP: " + vip + " dari 10 PC kosong.";
+    }
+
+    tombol.addEventListener("click", function () {
+        perbarui();
+        pesan("Sisa PC diperbarui.");
     });
-
-    tampilkanRiwayat();
 }
 
 /* Tautan "Pilih" di tabel tarif mengisi formulir pendaftaran */

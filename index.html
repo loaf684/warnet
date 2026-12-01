@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Warnet 100T — Tarif, Fasilitas, dan Pendaftaran</title>
     <meta name="description" content="Warnet 100T: 20 PC Reguler dan 10 PC VIP, buka 24 jam, tarif per jam, ketersediaan PC, dan formulir pendaftaran member.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,6 +17,7 @@
                     <li><a href="#tarif">Tarif</a></li>
                     <li><a href="#fasilitas">Fasilitas</a></li>
                     <li><a href="#daftar">Daftar Member</a></li>
+                    <li><a href="mapping.html">Mapping</a></li>
                 </ul>
             </nav>
         </div>
@@ -28,8 +30,8 @@
                 <h1>Warnet 100T</h1>
                 <p>Warnet di Jl. Merdeka No. 100, buka 24 jam. Ada 20 PC Reguler dan 10 PC VIP dengan internet 100 Mbps, ruang ber-AC, dan layanan kantin.</p>
                 <p>
-                    <a class="tombol" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Pesan meja via WhatsApp</a>
-                    <a class="tombol polos" href="#daftar">Daftar member</a>
+                    <a class="tombol" href="#daftar">Daftar member</a>
+                    <a class="tombol polos" href="#tarif">Lihat tarif</a>
                 </p>
                 <ul class="fakta">
                     <li>30 PC siap pakai</li>
@@ -194,16 +196,21 @@
             <!-- Pendaftaran -->
             <section id="daftar">
                 <h2>Daftar member</h2>
-                <p>Isi data dan pilih paket. Setelah dikirim, nomor member muncul di halaman ini dan bisa ditunjukkan di kasir.</p>
+                <p>Isi data dan pilih paket. Setelah dikirim, datanya masuk ke email operator dan ringkasannya muncul di halaman ini.</p>
 
                 <div class="dua-kolom">
-                    <form id="form-member" novalidate>
+                    <form id="form-member" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                        <input type="hidden" name="access_key" id="access-key" value="">
+                        <input type="hidden" name="subject" value="Pendaftaran member Warnet 100T">
+                        <input type="hidden" name="from_name" value="Formulir Warnet 100T">
+                        <input type="hidden" name="redirect" id="redirect" value="">
+                        <input type="hidden" name="botcheck" value="">
                         <label for="nama">Nama lengkap *
                             <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Budi Santoso">
                             <span class="error" id="error-nama"></span>
                         </label>
 
-                        <label for="hp">Nomor HP / WhatsApp *
+                        <label for="hp">Nomor HP *
                             <input id="hp" name="hp" type="tel" autocomplete="tel" placeholder="081234567890">
                             <span class="error" id="error-hp"></span>
                         </label>
@@ -238,15 +245,14 @@
                         <p class="baris-total"><span>Total</span> <span id="total-form">Rp0</span></p>
 
                         <button type="submit">Kirim pendaftaran</button>
-                        <a class="tombol polos" id="form-wa" href="https://wa.me/6281200001000" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a>
                     </form>
 
                     <aside>
                         <h3>Cara daftar</h3>
                         <ol class="daftar-bersih">
-                            <li>Isi nama dan nomor WhatsApp yang aktif.</li>
+                            <li>Isi nama dan nomor HP yang aktif.</li>
                             <li>Pilih paket dan jumlah PC.</li>
-                            <li>Kirim pendaftaran, lalu konfirmasi ke operator lewat WhatsApp.</li>
+                            <li>Kirim pendaftaran; datanya langsung masuk ke email operator.</li>
                         </ol>
                         <h3>Keuntungan member</h3>
                         <ul class="daftar-bersih">
@@ -258,23 +264,17 @@
                 </div>
 
                 <div class="hasil" id="kartu-member" style="margin-top:20px" hidden>
-                    <h3>Nomor member Anda</h3>
-                    <p>Simpan nomor ini dan tunjukkan di kasir.</p>
+                    <h3>Pendaftaran terkirim</h3>
+                    <p>Data sudah dikirim ke email operator. Simpan ringkasan ini.</p>
                     <ul>
                         <li><span>Nama</span> <span id="km-nama">-</span></li>
-                        <li><span>Nomor member</span> <span id="km-nomor">-</span></li>
                         <li><span>Paket</span> <span id="km-paket">-</span></li>
                         <li><span>Jumlah PC</span> <span id="km-pc">-</span></li>
                         <li><span>Total</span> <span id="km-total">-</span></li>
-                        <li><span>Waktu daftar</span> <span id="km-waktu">-</span></li>
+                        <li><span>Waktu kirim</span> <span id="km-waktu">-</span></li>
                     </ul>
                 </div>
 
-                <h3 style="margin-top:20px">Pendaftaran tersimpan</h3>
-                <ul class="daftar-bersih" id="riwayat">
-                    <li>Belum ada pendaftaran.</li>
-                </ul>
-                <p><button type="button" id="hapus-riwayat">Hapus riwayat</button></p>
             </section>
 
             <!-- Kontak -->
@@ -290,8 +290,8 @@
                         <p>Buka 24 jam setiap hari. Operator selalu ada di meja depan.</p>
                     </div>
                     <div>
-                        <h3>Kontak</h3>
-                        <p>Telepon/WA: <a href="tel:+6281200001000">0812-0000-1000</a><br>Email: halo@warnet100t.id</p>
+                        <h3>Telepon dan email</h3>
+                        <p><a href="tel:+6281200001000">0812-0000-1000</a><br>halo@warnet100t.id</p>
                     </div>
                 </div>
             </section>
@@ -305,6 +305,7 @@
                 <li><a href="#fasilitas">Fasilitas</a></li>
                 <li><a href="#daftar">Daftar member</a></li>
                 <li><a href="#kontak">Kontak</a></li>
+                <li><a href="mapping.html">Mapping</a></li>
             </ul>
             <p>&copy; 2026 Warnet 100T</p>
         </div>

@@ -310,6 +310,91 @@ figure {
     color: #666666;
 }
 
+/* Bagan halaman (mapping.html) */
+.bagan {
+    margin: 24px 0;
+}
+
+.bagan-akar {
+    position: relative;
+    padding-bottom: 24px;
+    text-align: center;
+}
+
+.bagan-akar::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 1px;
+    height: 24px;
+    background: #cccccc;
+}
+
+.bagan-baris {
+    display: flex;
+    gap: 16px;
+    border-top: 1px solid #cccccc;
+}
+
+.bagan-kolom {
+    position: relative;
+    flex: 1;
+    padding-top: 24px;
+    text-align: center;
+}
+
+.bagan-kolom::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 1px;
+    height: 24px;
+    background: #cccccc;
+}
+
+.kotak {
+    display: block;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #222222;
+    text-decoration: none;
+}
+
+.kotak:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.kotak-utama {
+    display: inline-block;
+    margin-bottom: 0;
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.kotak-utama:hover {
+    color: #ffffff;
+}
+
+.kotak-kecil {
+    font-size: 0.9rem;
+}
+
+.kotak-kosong {
+    color: #777777;
+}
+
+.bagan-kolom-aktif .kotak {
+    border-style: dashed;
+}
+
 /* Pesan singkat */
 .pesan {
     position: fixed;
@@ -351,5 +436,23 @@ footer ul {
     .hero {
         min-height: calc(100vh - 61px);
         padding: 24px 0;
+    }
+
+    .bagan-baris {
+        display: block;
+        border-top: 0;
+    }
+
+    .bagan-kolom {
+        padding-top: 12px;
+    }
+
+    .bagan-kolom::before,
+    .bagan-akar::after {
+        display: none;
+    }
+
+    .bagan-akar {
+        padding-bottom: 12px;
     }
 }
