@@ -66,7 +66,7 @@ Situs ini sengaja dibuat seperti pekerjaan mata kuliah HTML/CSS/JavaScript: satu
 - Satu warna aksen (#2563eb) dipakai untuk tombol, tautan, dan garis tabel.
 - Semua jarak memakai angka bulat (8/16/24px); tidak ada nilai clamp atau variabel rumit.
 - Isi halaman dibagi dengan garis 1px `#eeeeee` antar bagian.
-- Tidak ada JavaScript untuk tampilan; JS hanya untuk kalkulator, angka sisa PC, dan formulir.
+- Tidak ada JavaScript untuk tampilan; JS hanya untuk formulir pendaftaran dan tautan "Pilih" pada tabel tarif.
 
 ## Colors
 
@@ -97,7 +97,7 @@ Hitam-putih dengan satu aksen biru; tidak ada warna dekoratif.
 
 ## Layout
 
-Situs satu halaman (`index.html`) dengan kontainer `.wrap` selebar maksimum 960px dan padding 20px. Bagian pertama adalah `.hero` setinggi satu layar (`min-height: calc(100vh - 61px)`) yang memakai foto ruang sebagai **latar penuh** (`background-image` + `background-size: cover`, dengan lapisan hitam 60% agar teks terbaca); teks, tombol, dan daftar fakta berwarna putih dan dibatasi lebar 640px di sisi kiri. Setelah digulir, bagian berikutnya muncul berurutan (tarif, kalkulator, fasilitas, pendaftaran, kontak) dan masing-masing dipisahkan garis atas 1px. Tautan menu memakai `#tarif`, `#fasilitas`, `#daftar`, dan `#kontak`; `scroll-behavior: smooth` membuat perpindahannya bergulir. Halaman kedua, `mapping.html`, memuat bagan susunan halaman (`.bagan`, `.bagan-akar`, `.bagan-baris`, `.bagan-kolom`, `.kotak`) yang kotaknya bisa diklik; garis penghubung dibuat dari border 1px dan garis `::before`/`::after`, dan seluruh bagan menumpuk menjadi satu kolom di bawah 720px. Tata letak grid sederhana dipakai seperlunya: `.dua-kolom` (2fr 1fr) untuk formulir dan info samping, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px tata letak menjadi satu kolom dan hero tetap setinggi satu layar. Ikon tab memakai `favicon.svg` (monitor biru-putih) yang dipasang di kedua halaman.
+Situs satu halaman (`index.html`) dengan kontainer `.wrap` selebar maksimum 960px dan padding 20px. Bagian pertama adalah `.hero` setinggi satu layar (`min-height: calc(100vh - 61px)`) yang memakai foto ruang sebagai **latar penuh** (`background-image` + `background-size: cover`, dengan lapisan hitam 60% agar teks terbaca); teks, tombol, dan daftar fakta berwarna putih dan dibatasi lebar 640px di sisi kiri. Setelah digulir, bagian berikutnya muncul berurutan (tarif, fasilitas, pendaftaran, kontak) dan masing-masing dipisahkan garis atas 1px. Tautan menu memakai `#tarif`, `#fasilitas`, `#daftar`, dan `#kontak`; `scroll-behavior: smooth` membuat perpindahannya bergulir. Halaman kedua, `mapping.html`, memuat bagan susunan halaman (`.bagan`, `.bagan-akar`, `.bagan-baris`, `.bagan-kolom`, `.kotak`) yang kotaknya bisa diklik; garis penghubung dibuat dari border 1px dan garis `::before`/`::after`, dan seluruh bagan menumpuk menjadi satu kolom di bawah 720px. Tata letak grid sederhana dipakai seperlunya: `.dua-kolom` (2fr 1fr) untuk formulir dan info samping, `.tiga-kolom` dan `.galeri` (tiga kolom sama lebar). Di bawah 720px tata letak menjadi satu kolom dan hero tetap setinggi satu layar. Ikon tab memakai `favicon.svg` (monitor biru-putih) yang dipasang di kedua halaman.
 
 ## Elevation & Depth
 

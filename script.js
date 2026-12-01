@@ -11,9 +11,8 @@ var PRICE = {
     vip: { 1: 8000, 3: 20000, 6: 35000 }
 };
 
-/* Access key Web3Forms. Ambil di https://app.web3forms.com/dashboard
-   (Create New Access Key), lalu ganti nilai di bawah ini. */
-var WEB3FORMS_KEY = "GANTI_DENGAN_ACCESS_KEY_ANDA";
+/* Access key Web3Forms (https://app.web3forms.com/dashboard). */
+var WEB3FORMS_KEY = "766dfa40-900f-403b-9ed5-540b5f80a432";
 var WEB3FORMS_URL = "https://api.web3forms.com/submit";
 
 function $(id) {
@@ -36,96 +35,9 @@ function pesan(teks) {
     }, 3500);
 }
 
-/* Hitung biaya: harga paket dikali jumlah PC, dikurangi diskon. */
-function hitungBiaya(harga, jumlah, member) {
-    var subtotal = harga * jumlah;
-    var diskonMember = member ? Math.round(subtotal * 0.1) : 0;
-    var diskonRamai = subtotal >= 100000 ? Math.round(subtotal * 0.05) : 0;
-    return {
-        subtotal: subtotal,
-        diskonMember: diskonMember,
-        diskonRamai: diskonRamai,
-        total: subtotal - diskonMember - diskonRamai
-    };
-}
-
-/* Ambil daftar paket dari tabel tarif di halaman. */
-function paketDariTabel() {
-    var baris = document.querySelectorAll("tr[data-paket]");
-    var daftar = [];
-    for (var i = 0; i < baris.length; i++) {
-        daftar.push({
-            kelas: baris[i].getAttribute("data-kelas"),
-            jam: parseInt(baris[i].getAttribute("data-jam"), 10),
-            harga: parseInt(baris[i].getAttribute("data-harga"), 10)
-        });
-    }
-    return daftar;
-}
-
-function cariHarga(kelas, jam) {
-    var daftar = paketDariTabel();
-    for (var i = 0; i < daftar.length; i++) {
-        if (daftar[i].kelas === kelas && daftar[i].jam === jam) {
-            return daftar[i].harga;
-        }
-    }
-    if (PRICE[kelas] && PRICE[kelas][jam]) {
-        return PRICE[kelas][jam];
-    }
-    return 0;
-}
-
-/* Kalkulator biaya */
-function pasangKalkulator() {
-    var form = $("form-hitung");
-    var select = $("durasi");
-    if (!form || !select) {
-        return;
-    }
-
-    var daftar = paketDariTabel();
-    for (var i = 0; i < daftar.length; i++) {
-        var opsi = document.createElement("option");
-        opsi.value = daftar[i].kelas + "|" + daftar[i].jam;
-        opsi.textContent = KELAS[daftar[i].kelas] + " — " + daftar[i].jam + " jam";
-        select.appendChild(opsi);
-    }
-
-    form.addEventListener("submit", function (e) {
-        e.preventDefault();
-
-        var nilai = select.value.split("|");
-        var kelas = nilai[0];
-        var jam = parseInt(nilai[1], 10) || 0;
-        var jumlah = parseInt($("jumlah").value, 10) || 1;
-        var member = $("member").checked;
-        var hasil = $("hasil");
-
-        if (!kelas || !jam) {
-            hasil.innerHTML = '<p class="ket">Pilih durasi dulu, lalu tekan Hitung.</p>';
-            return;
-        }
-
-        var harga = cariHarga(kelas, jam);
-        var biaya = hitungBiaya(harga, jumlah, member);
-        var html = "<ul>";
-        html += "<li><span>Paket " + KELAS[kelas] + " " + jam + " jam</span><span>" + rupiah(harga) + "</span></li>";
-        html += "<li><span>" + jumlah + " PC</span><span>" + rupiah(biaya.subtotal) + "</span></li>";
-
-        if (biaya.diskonMember > 0) {
-            html += "<li><span>Potongan member 10%</span><span>-" + rupiah(biaya.diskonMember) + "</span></li>";
-        }
-        if (biaya.diskonRamai > 0) {
-            html += "<li><span>Potongan ramai 5%</span><span>-" + rupiah(biaya.diskonRamai) + "</span></li>";
-        }
-
-        html += "</ul>";
-        html += '<p class="baris-total"><span>Total</span><span>' + rupiah(biaya.total) + "</span></p>";
-        html += '<p class="ket">Lanjutkan lewat formulir pendaftaran di bagian bawah halaman.</p>';
-
-        hasil.innerHTML = html;
-    });
+/* Total harga paket: harga per PC dikali jumlah PC. */
+function totalPaket(harga, jumlah) {
+    return harga * jumlah;
 }
 
 /* Formulir pendaftaran: validasi, lalu kirim ke email lewat Web3Forms */
@@ -136,14 +48,6 @@ function pasangFormulir() {
     }
 
     var select = $("paket");
-
-    /* Nilai untuk jalur kirim form biasa (tanpa AJAX) */
-    if ($("access-key")) {
-        $("access-key").value = WEB3FORMS_KEY;
-    }
-    if ($("redirect")) {
-        $("redirect").value = window.location.origin + window.location.pathname + "#daftar";
-    }
 
     for (var kelas in PRICE) {
         var grup = document.createElement("optgroup");
@@ -157,6 +61,14 @@ function pasangFormulir() {
         select.appendChild(grup);
     }
 
+    /* Nilai untuk jalur kirim form biasa (tanpa AJAX) */
+    if ($("access-key")) {
+        $("access-key").value = WEB3FORMS_KEY;
+    }
+    if ($("redirect")) {
+        $("redirect").value = window.location.origin + window.location.pathname + "#daftar";
+    }
+
     function tampilkanTotal() {
         var nilai = select.value.split("|");
         var jumlah = parseInt($("pc").value, 10) || 1;
@@ -164,7 +76,7 @@ function pasangFormulir() {
             $("total-form").textContent = rupiah(0);
             return;
         }
-        $("total-form").textContent = rupiah(hitungBiaya(PRICE[nilai[0]][nilai[1]], jumlah, false).total);
+        $("total-form").textContent = rupiah(totalPaket(PRICE[nilai[0]][nilai[1]], jumlah));
     }
 
     /* Isi otomatis dari tautan seperti index.html?paket=vip&jam=3&pc=2#daftar */
@@ -239,14 +151,9 @@ function pasangFormulir() {
             return;
         }
 
-        if (WEB3FORMS_KEY.indexOf("GANTI_") === 0) {
-            pesan("Formulir belum tersambung: isi access key Web3Forms dulu.");
-            return;
-        }
-
         var nilai = select.value.split("|");
         var jumlah = parseInt($("pc").value, 10);
-        var biaya = hitungBiaya(PRICE[nilai[0]][nilai[1]], jumlah, false);
+        var total = totalPaket(PRICE[nilai[0]][nilai[1]], jumlah);
 
         var isian = new FormData();
         isian.append("access_key", WEB3FORMS_KEY);
@@ -258,7 +165,7 @@ function pasangFormulir() {
         isian.append("paket", KELAS[nilai[0]] + " " + nilai[1] + " jam");
         isian.append("jumlah_pc", String(jumlah));
         isian.append("catatan", $("catatan").value.trim());
-        isian.append("total", rupiah(biaya.total));
+        isian.append("total", rupiah(total));
         isian.append("botcheck", "");
 
         var tombol = form.querySelector("button[type=submit]");
@@ -273,7 +180,7 @@ function pasangFormulir() {
                     $("km-nama").textContent = $("nama").value.trim() || "-";
                     $("km-paket").textContent = KELAS[nilai[0]] + " " + nilai[1] + " jam";
                     $("km-pc").textContent = jumlah + " PC";
-                    $("km-total").textContent = rupiah(biaya.total);
+                    $("km-total").textContent = rupiah(total);
                     $("km-waktu").textContent = new Date().toLocaleString("id-ID");
                     $("kartu-member").hidden = false;
                     form.reset();
@@ -288,26 +195,6 @@ function pasangFormulir() {
                 pesan("Mengirim lewat form biasa...");
                 form.submit();
             });
-    });
-}
-
-/* Sisa PC di bagian fasilitas (angka simulasi) */
-function pasangKetersediaan() {
-    var tombol = $("segar");
-    if (!tombol) {
-        return;
-    }
-
-    function perbarui() {
-        var reguler = Math.floor(Math.random() * 21);
-        var vip = Math.floor(Math.random() * 11);
-        $("sisa-reguler").textContent = "Reguler: " + reguler + " dari 20 PC kosong.";
-        $("sisa-vip").textContent = "VIP: " + vip + " dari 10 PC kosong.";
-    }
-
-    tombol.addEventListener("click", function () {
-        perbarui();
-        pesan("Sisa PC diperbarui.");
     });
 }
 
@@ -329,8 +216,6 @@ function pasangTombolPilih() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-    pasangKalkulator();
-    pasangKetersediaan();
     pasangFormulir();
     pasangTombolPilih();
 });
