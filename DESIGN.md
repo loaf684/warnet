@@ -3,8 +3,9 @@ name: Warnet 100T
 description: Situs warnet sederhana — HTML, CSS, dan JavaScript dasar tanpa framework.
 colors:
   teks: "#222222"
-  latar: "#ffffff"
-  latar-lembut: "#f8f8f8"
+  halaman: "#f5f7fa"
+  permukaan: "#ffffff"
+  kepala-tabel: "#eef2f7"
   garis: "#dddddd"
   aksen: "#2563eb"
   aksen-teks: "#ffffff"
@@ -70,15 +71,16 @@ Situs ini sengaja dibuat seperti pekerjaan mata kuliah HTML/CSS/JavaScript: satu
 
 ## Colors
 
-Hitam-putih dengan satu aksen biru; tidak ada warna dekoratif.
+Halaman biru-abu sangat muda dengan bidang putih dan satu aksen biru; tidak ada warna dekoratif.
 
 ### Primary
 - **Biru Aksen** (#2563eb): tombol, tautan, dan garis fokus. Tidak dipakai sebagai latar besar.
 
 ### Neutral
 - **Teks** (#222222): semua tulisan.
-- **Latar** (#ffffff): halaman dan kolom isian.
-- **Latar Lembut** (#f8f8f8): kepala halaman dan kaki halaman.
+- **Halaman** (#f5f7fa): latar seluruh halaman.
+- **Permukaan** (#ffffff): tabel, kolom isian, kotak hasil, serta kepala dan kaki halaman.
+- **Kepala Tabel** (#eef2f7): baris judul tabel.
 - **Garis** (#dddddd): bingkai tabel, kolom isian, dan kotak hasil.
 - **Galat** (#b00020): pesan kesalahan pada formulir.
 
