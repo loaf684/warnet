@@ -18,6 +18,7 @@ body {
 }
 
 .wrap {
+    width: 100%;
     max-width: 960px;
     margin: 0 auto;
     padding: 0 20px;
@@ -97,29 +98,26 @@ main section {
     border-top: 0;
 }
 
-/* Hero penuh layar */
+/* Hero penuh layar: foto ruang sebagai latar */
 .hero {
     display: flex;
     align-items: center;
     min-height: calc(100vh - 61px);
     padding: 40px 0;
     border-top: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("scr/img/war2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
 }
 
-.hero-isi {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    gap: 24px;
-    align-items: center;
-    width: 100%;
+.hero h1,
+.hero p {
+    color: #ffffff;
 }
 
-.hero img {
-    width: 100%;
-    max-height: 60vh;
-    object-fit: cover;
-    border: 1px solid #dddddd;
-    border-radius: 4px;
+.hero .fakta {
+    color: #eeeeee;
 }
 
 .fakta {
@@ -346,8 +344,7 @@ footer ul {
 @media (max-width: 720px) {
     .dua-kolom,
     .tiga-kolom,
-    .galeri,
-    .hero-isi {
+    .galeri {
         grid-template-columns: 1fr;
     }
 
